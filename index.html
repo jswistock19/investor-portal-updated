@@ -1,0 +1,1971 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>R.E.A.L. Holdings LLC — Q2 2026 Investor Portal</title>
+<meta name="description" content="Confidential Q2 2026 deal pipeline portal — R.E.A.L. Holdings LLC. Jonathan Swistock, CEO. 20 active ventures, $73.8M equipment collateral, $2.4B Oman JV. Prepared for AAJ Capital × Cap Sherpa and accredited investors." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --navy:#0D1B2A; --navy-mid:#152338; --navy-light:#1E3252;
+  --gold:#C9922A; --gold-light:#E8B460; --gold-dim:#8C6420;
+  --teal:#01696F; --teal-light:#4F98A3;
+  --text:#E8E6E0; --text-muted:#9B9890; --text-faint:#5A5855;
+  --border:#2A3D52; --surface:#152338; --surface-2:#1A2A40;
+  --font-display:'DM Serif Display',Georgia,serif; --font-body:'DM Sans',system-ui,sans-serif;
+  --radius-sm:.375rem; --radius-md:.5rem; --radius-lg:.75rem; --radius-xl:1rem;
+  --transition:200ms cubic-bezier(.16,1,.3,1); --shadow-card:0 4px 24px rgba(0,0,0,.35);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;scroll-padding-top:80px}
+body{font-family:var(--font-body);font-size:clamp(1rem,.96rem+.2vw,1.08rem);background:var(--navy);color:var(--text);line-height:1.65}
+img,svg{display:block;max-width:100%}
+a{color:var(--gold-light);text-decoration:none;transition:color var(--transition)}
+a:hover{color:var(--gold)}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.15;text-wrap:balance}
+em{font-style:italic;color:var(--gold-light)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 var(--space-8,2rem)}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:.9rem 2rem;background:rgba(13,27,42,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.nav-logo{display:flex;align-items:center;gap:.75rem}
+.nav-logo-text{font-family:var(--font-display);font-size:1.05rem;color:var(--text)}
+.nav-logo-text span{color:var(--gold)}
+.nav-links{display:flex;gap:1.5rem;list-style:none}
+.nav-links a{font-size:.8rem;font-weight:500;color:var(--text-muted)}
+.nav-links a:hover{color:var(--gold-light)}
+.nav-cta{background:var(--gold);color:var(--navy)!important;padding:.5rem 1rem;border-radius:9999px;font-size:.8rem;font-weight:600}
+.nav-cta:hover{background:var(--gold-light)}
+
+/* HERO */
+header{padding:8rem 0 0}
+.hero{max-width:1200px;margin:0 auto;padding:0 2rem 3rem;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(201,146,42,.1);border:1px solid rgba(201,146,42,.3);border-radius:9999px;padding:.4rem 1rem;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--gold-light);margin-bottom:1.5rem}
+.hero-badge-dot{width:7px;height:7px;border-radius:50%;background:var(--gold-light);box-shadow:0 0 8px var(--gold-light)}
+.hero h1{font-size:clamp(2.4rem,1.5rem+4vw,4.4rem);margin-bottom:1.25rem}
+.hero-sub{max-width:760px;margin:0 auto 2rem;color:var(--text-muted);font-size:clamp(1rem,.95rem+.3vw,1.2rem)}
+.hero-meta{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 2.5rem;margin:0 auto 2.25rem;max-width:900px;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:1.5rem 0}
+.hero-meta-item{display:flex;flex-direction:column;gap:.2rem}
+.hero-meta-label{font-size:.68rem;text-transform:uppercase;letter-spacing:.1em;color:var(--text-faint)}
+.hero-meta-value{font-size:.95rem;color:var(--text);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:1rem}
+.btn-primary{background:var(--gold);color:var(--navy)!important;padding:.8rem 1.6rem;border-radius:9999px;font-weight:600;font-size:.92rem}
+.btn-primary:hover{background:var(--gold-light)}
+.btn-outline{border:1px solid var(--border);color:var(--text)!important;padding:.8rem 1.6rem;border-radius:9999px;font-weight:600;font-size:.92rem}
+.btn-outline:hover{border-color:var(--gold-dim);color:var(--gold-light)!important}
+
+/* KPI STRIP */
+.kpi-strip{border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--navy-mid)}
+.kpi-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.kpi-item{padding:1.6rem 1.4rem;border-right:1px solid var(--border);display:flex;flex-direction:column;gap:.3rem}
+.kpi-item:nth-child(4n){border-right:none}
+.kpi-value{font-family:var(--font-display);font-size:1.9rem;color:var(--gold-light);line-height:1}
+.kpi-label{font-size:.78rem;color:var(--text-muted);font-weight:500}
+.kpi-note{font-size:.7rem;color:var(--text-faint)}
+
+/* SECTIONS */
+section{padding:4.5rem 0}
+.section-inner{max-width:1200px;margin:0 auto;padding:0 2rem}
+.section-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.14em;color:var(--gold);margin-bottom:.6rem}
+.section-title{font-size:clamp(1.8rem,1.3rem+2vw,2.8rem);margin-bottom:1rem}
+.section-desc{max-width:760px;color:var(--text-muted);margin-bottom:2.5rem;font-size:1.02rem}
+.alt-bg{background:var(--navy-mid);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+
+/* CEO LETTER */
+.letter{background:linear-gradient(135deg,rgba(201,146,42,.08),rgba(1,105,111,.05));border:1px solid rgba(201,146,42,.22);border-radius:var(--radius-xl);padding:2.5rem}
+.letter p{color:var(--text-muted);margin-bottom:1rem}
+.letter p strong{color:var(--text)}
+.letter-sign{margin-top:1.5rem;font-family:var(--font-display);color:var(--text);font-size:1.1rem}
+.letter-sign span{display:block;font-family:var(--font-body);font-size:.82rem;color:var(--text-faint);margin-top:.2rem}
+
+/* DOSSIER CARDS */
+.dossier-list{display:flex;flex-direction:column;gap:1.5rem}
+.dossier{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);padding:1.8rem;transition:border-color var(--transition),box-shadow var(--transition)}
+.dossier:hover{border-color:var(--gold-dim);box-shadow:var(--shadow-card)}
+.dossier.featured{border-left:3px solid var(--gold)}
+.dossier-head{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
+.dossier-head-left{flex:1;min-width:260px}
+.dossier-tag{display:inline-block;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;padding:3px .7rem;border-radius:9999px;margin-bottom:.7rem}
+.new-badge{display:inline-block;font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;padding:3px .7rem;border-radius:9999px;margin-left:.4rem;background:var(--gold);color:var(--navy)}
+.tag-flagship{background:rgba(201,146,42,.15);color:var(--gold-light)}
+.tag-development{background:rgba(79,152,163,.15);color:#7EC8D4}
+.tag-media{background:rgba(120,80,180,.2);color:#B08FE8}
+.tag-international{background:rgba(50,130,80,.2);color:#7DC89A}
+.tag-wellness{background:rgba(180,90,40,.2);color:#E8A870}
+.tag-technology{background:rgba(60,100,200,.2);color:#85AEFF}
+.tag-real-estate{background:rgba(150,50,100,.18);color:#D890B8}
+.tag-defense{background:rgba(180,40,40,.18);color:#E88080}
+.tag-energy{background:rgba(20,160,120,.2);color:#5ED8B0}
+.tag-sba{background:rgba(201,146,42,.2);color:#F0C870}
+.dossier-name{font-size:1.45rem;color:var(--text);margin-bottom:.4rem}
+.dossier-tagline{font-size:.92rem;color:var(--gold-light);font-style:italic;line-height:1.5}
+.dossier-status{flex-shrink:0;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.4rem .8rem;border-radius:9999px;white-space:nowrap}
+.st-active{background:rgba(20,160,120,.18);color:#5ED8B0;border:1px solid rgba(20,160,120,.35)}
+.st-raising{background:rgba(201,146,42,.18);color:var(--gold-light);border:1px solid rgba(201,146,42,.35)}
+.st-signed{background:rgba(60,100,200,.2);color:#85AEFF;border:1px solid rgba(60,100,200,.4)}
+.st-partner{background:rgba(79,152,163,.2);color:#7EC8D4;border:1px solid rgba(79,152,163,.4)}
+.st-deadline{background:rgba(180,90,40,.2);color:#E8A870;border:1px solid rgba(180,90,40,.4)}
+.st-hold{background:rgba(180,40,40,.18);color:#E88080;border:1px solid rgba(180,40,40,.4)}
+.dossier-summary{color:var(--text-muted);font-size:.96rem;margin:1.1rem 0 1.3rem;max-width:900px}
+.dossier-metrics{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:.5rem}
+.metric{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:var(--radius-md);padding:.6rem .9rem;display:flex;flex-direction:column;gap:.1rem;min-width:120px}
+.metric-val{font-family:var(--font-display);font-size:1.2rem;color:var(--gold-light);line-height:1.1}
+.metric-lbl{font-size:.7rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:.05em}
+.dossier-details{margin-top:1.2rem;border-top:1px solid var(--border);padding-top:.4rem}
+.dossier-details summary{cursor:pointer;list-style:none;font-size:.82rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--teal-light);padding:.7rem 0;display:flex;align-items:center;gap:.5rem}
+.dossier-details summary::-webkit-details-marker{display:none}
+.dossier-details .chev{transition:transform var(--transition)}
+.dossier-details[open] .chev{transform:rotate(180deg)}
+.dossier-grid{display:grid;grid-template-columns:1fr;gap:0;margin-top:.5rem}
+.dossier-row{display:grid;grid-template-columns:200px 1fr;gap:1.2rem;padding:.7rem 0;border-bottom:1px solid var(--border)}
+.dossier-row:last-child{border-bottom:none}
+.dossier-label{font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;color:var(--text-faint)}
+.dossier-value{font-size:.92rem;color:var(--text)}
+.dossier-extra{margin-top:1.5rem}
+.extra-title{font-size:.95rem;color:var(--gold-light);margin-bottom:.8rem}
+.dossier-link{display:inline-block;margin-top:1.2rem;font-size:.85rem;font-weight:600}
+
+/* TABLES */
+.table-wrap{overflow-x:auto;border:1px solid var(--border);border-radius:var(--radius-lg)}
+.data-table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:560px}
+.data-table th{background:var(--navy);color:var(--text-muted);text-align:left;padding:.7rem .9rem;font-weight:600;text-transform:uppercase;letter-spacing:.05em;font-size:.72rem;border-bottom:1px solid var(--border)}
+.data-table td{padding:.65rem .9rem;border-bottom:1px solid var(--border);color:var(--text-muted);vertical-align:top}
+.data-table tr:last-child td{border-bottom:none}
+.data-table .num{text-align:right;font-variant-numeric:tabular-nums}
+.data-table .gold{color:var(--gold-light)}
+.data-table .muted{color:var(--text-faint);font-size:.8rem}
+.data-table td strong{color:var(--text)}
+.total-row td{background:rgba(201,146,42,.07);border-top:2px solid var(--gold-dim)}
+.summary-table a{color:var(--text)}
+.summary-table a:hover{color:var(--gold-light)}
+.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:.5rem;vertical-align:middle}
+.status-dot.st-active{background:#5ED8B0} .status-dot.st-raising{background:var(--gold-light)}
+.status-dot.st-signed{background:#85AEFF} .status-dot.st-partner{background:#7EC8D4}
+.status-dot.st-deadline{background:#E8A870} .status-dot.st-hold{background:#E88080}
+
+/* FILTER BAR */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2rem}
+.filter-btn{background:var(--surface);border:1px solid var(--border);color:var(--text-muted);padding:.45rem 1rem;border-radius:9999px;font-size:.8rem;font-weight:600;cursor:pointer;transition:all var(--transition)}
+.filter-btn:hover{border-color:var(--gold-dim);color:var(--gold-light)}
+.filter-btn.active{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+
+/* TIMELINE */
+.timeline{display:flex;flex-direction:column;gap:0}
+.tl-item{display:grid;grid-template-columns:130px 1fr auto;gap:1.5rem;padding:1rem 0;border-bottom:1px solid var(--border);align-items:center}
+.tl-date{font-family:var(--font-display);color:var(--gold-light);font-size:1rem}
+.tl-action{color:var(--text)}
+.tl-venture{font-size:.8rem;color:var(--text-faint)}
+.tl-pri{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding:.3rem .7rem;border-radius:9999px;white-space:nowrap}
+.pri-urgent{background:rgba(180,40,40,.2);color:#E88080}
+.pri-high{background:rgba(201,146,42,.2);color:var(--gold-light)}
+.pri-key{background:rgba(20,160,120,.18);color:#5ED8B0}
+.pri-track{background:rgba(79,152,163,.18);color:#7EC8D4}
+
+/* CTA */
+.cta-block{background:linear-gradient(135deg,var(--navy-light),var(--teal));border-radius:var(--radius-xl);padding:3rem;text-align:center}
+.cta-block h2{font-size:2rem;margin-bottom:1rem}
+.cta-block p{color:rgba(255,255,255,.85);max-width:560px;margin:0 auto 1.8rem}
+
+/* FOOTER */
+footer{background:var(--navy-mid);border-top:1px solid var(--border);padding:3rem 0 2rem}
+.footer-inner{max-width:1200px;margin:0 auto;padding:0 2rem}
+.footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem;margin-bottom:2rem}
+.footer-brand{max-width:340px}
+.footer-brand p{font-size:.85rem;color:var(--text-muted);margin-top:.6rem}
+.confidential-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(201,146,42,.1);border:1px solid rgba(201,146,42,.25);border-radius:9999px;padding:.3rem 1rem;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--gold)}
+.footer-disclaimer{border-top:1px solid var(--border);padding-top:1.5rem;font-size:.72rem;color:var(--text-faint);line-height:1.6}
+
+@media(max-width:900px){.kpi-grid{grid-template-columns:repeat(2,1fr)}.kpi-item:nth-child(4n){border-right:1px solid var(--border)}.kpi-item:nth-child(2n){border-right:none}.dossier-row{grid-template-columns:1fr;gap:.2rem}.tl-item{grid-template-columns:1fr;gap:.3rem}}
+@media(max-width:768px){nav{padding:.7rem 1rem}.nav-links{display:none}.section-inner,.footer-inner,.hero,.wrap{padding-left:1rem;padding-right:1rem}.dossier{padding:1.3rem}.cta-block,.letter{padding:1.8rem}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-label="R.E.A.L. Holdings logo">
+      <rect width="32" height="32" rx="7" fill="#C9922A"/>
+      <text x="5" y="23" font-family="Georgia,serif" font-weight="700" font-size="17" fill="#0D1B2A">R</text>
+      <circle cx="24" cy="10" r="4" fill="#0D1B2A" opacity="0.4"/>
+      <circle cx="24" cy="10" r="2" fill="#0D1B2A"/>
+    </svg>
+    <span class="nav-logo-text">R.E.A.L. Holdings <span>× AAJ Capital × Cap Sherpa</span></span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#new">New This Quarter</a></li>
+    <li><a href="#featured">Flagship Deals</a></li>
+    <li><a href="#ventures">All Ventures</a></li>
+    <li><a href="#summary">Portfolio</a></li>
+    <li><a href="#timeline">Deadlines</a></li>
+    <li><a href="#contact" class="nav-cta">Capital Contact</a></li>
+  </ul>
+</nav>
+
+<header>
+  <div class="hero">
+    <div class="hero-badge"><span class="hero-badge-dot"></span>Q2 2026 Quarterly Investor Portal · Confidential</div>
+    <h1>Building the <em>Next</em><br>American Portfolio</h1>
+    <p class="hero-sub">The full R.E.A.L. Holdings deal pipeline — <strong>20 active ventures</strong> across healthcare, sustainable infrastructure, logistics, defense, media, technology, spirits, real estate, and international development. Every project, fully detailed: capital raises, financials, SBA packages, grant deadlines, ownership, and partner contacts.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item"><span class="hero-meta-label">CEO &amp; 90% Owner</span><span class="hero-meta-value">Jonathan Swistock</span></div>
+      <div class="hero-meta-item"><span class="hero-meta-label">Entity</span><span class="hero-meta-value">R.E.A.L. Holdings LLC</span></div>
+      <div class="hero-meta-item"><span class="hero-meta-label">HQ</span><span class="hero-meta-value">Richmond, KY · LA · Pittsburgh</span></div>
+      <div class="hero-meta-item"><span class="hero-meta-label">Capital Partner</span><span class="hero-meta-value">AAJ Capital × Cap Sherpa</span></div>
+      <div class="hero-meta-item"><span class="hero-meta-label">Active Ventures</span><span class="hero-meta-value">20 Ventures</span></div>
+      <div class="hero-meta-item"><span class="hero-meta-label">Report Date</span><span class="hero-meta-value">May 29, 2026</span></div>
+    </div>
+    <div class="hero-actions">
+      <a href="#new" class="btn-primary">New This Quarter →</a>
+      <a href="#ventures" class="btn-outline">All 20 Venture Dossiers</a>
+      <a href="#timeline" class="btn-outline">Critical Deadlines →</a>
+    </div>
+  </div>
+</header>
+
+<div class="kpi-strip">
+  <div class="kpi-grid">
+    <div class="kpi-item"><span class="kpi-value">20</span><span class="kpi-label">Active Ventures</span><span class="kpi-note">Across 9 sectors</span></div>
+    <div class="kpi-item"><span class="kpi-value">$73.8M</span><span class="kpi-label">Equipment Collateral</span><span class="kpi-note">Est. $59M SBA loan @ 80%</span></div>
+    <div class="kpi-item"><span class="kpi-value">$2.4B</span><span class="kpi-label">Oman JV (Signed)</span><span class="kpi-note">Al Tasnim Group · 20-year</span></div>
+    <div class="kpi-item"><span class="kpi-value">$1M</span><span class="kpi-label">CEO Success Fee</span><span class="kpi-note">On $20M+ Theis financing</span></div>
+    <div class="kpi-item"><span class="kpi-value">$46.7M</span><span class="kpi-label">R.E.A.L. PT Pre-Money</span><span class="kpi-note">UBS term sheet · $7M raise</span></div>
+    <div class="kpi-item"><span class="kpi-value">$311M</span><span class="kpi-label">XTT Yr 5 Net Income</span><span class="kpi-note">Battery transport monopoly</span></div>
+    <div class="kpi-item"><span class="kpi-value">$375M</span><span class="kpi-label">KY Platform Annual Profit</span><span class="kpi-note">47 LFG sites statewide</span></div>
+    <div class="kpi-item"><span class="kpi-value">90/10</span><span class="kpi-label">JS / CM Ownership</span><span class="kpi-note">Chris Mahaffey passive minority</span></div>
+  </div>
+</div>
+
+<!-- CEO LETTER -->
+<section id="letter">
+  <div class="section-inner">
+    <p class="section-label">CEO Letter — Q2 2026</p>
+    <h2 class="section-title">A Portfolio More Activated Than Ever</h2>
+    <div class="letter">
+      <p>This Q2 2026 report covers all 20 active ventures under R.E.A.L. Holdings LLC as of May 29, 2026. Major milestones this quarter include the <strong>Windward–Theis $73.8M SBA financing package</strong> now in active lender discussions, the <strong>UBS term sheet on R.E.A.L. PT &amp; Wellness</strong>, the <strong>iO2 July 15th production launch</strong>, and our engagement with AAJ Capital / Cap Sherpa for multi-deal capital access.</p>
+      <p>I am relocating to Los Angeles full time — and the flagship first R.E.A.L. PT &amp; Wellness physical location will open in LA, at the epicenter of the wellness, longevity, and hyperbaric therapy market. I have finalized a strategic manufacturing partnership with <strong>Pressure Partners</strong>, whose hyperbaric chambers and wellness machines will be built using Theis Tekton advanced composites — a vertically integrated pipeline from manufacturing through distribution to deployment.</p>
+      <p>I have brought <strong>MagWater / Electro-Aeration</strong> into the R.E.A.L.-Theis North Shore Pittsburgh development as a third partner, and I am personally leading their $1,000,000 raise. R.E.A.L. Holdings and iO2 are co-developing <strong>Green Drops</strong> (R.E.A.L. Holdings 80%), funded by Chris Mahaffey's $25,000 investment arriving next week. I have also structured a $1,000,000 success fee with Jason Theis upon closing $20M+ in Theis financing. The Kentucky Industrial Platform alone represents a generational opportunity with $375M+ annual profit potential at statewide scale.</p>
+      <p class="letter-sign">Jonathan Swistock<span>Chief Executive Officer, R.E.A.L. Holdings LLC (90%) · jswistock@gmail.com · May 29, 2026</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- NEW THIS QUARTER -->
+<section id="new" class="alt-bg">
+  <div class="section-inner">
+    <p class="section-label">★ New Ventures — Added Q2 2026</p>
+    <h2 class="section-title">New <em>This Quarter</em></h2>
+    <p class="section-desc">Three new ventures and partnerships came online this quarter from the Q2 2026 investor update — each fully detailed below with ownership, capital, and synergy across the R.E.A.L. Holdings ecosystem.</p>
+    <div class="dossier-list">
+      <article class="dossier" id="v-green-drops" data-tag="wellness" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Health / Wellness</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">Green Drops</h3>
+          <p class="dossier-tagline">Health &amp; wellness drops — R.E.A.L. Holdings 80% + iO2 Technologies · $25K launch capital funded.</p>
+        </div>
+        <span class="dossier-status st-active">LAUNCHING — Funded</span>
+      </div>
+      <p class="dossier-summary">A new health and wellness drops product co-developed with iO2 Technologies, leveraging iO2&#x27;s oxygenation and water science platform. $25,000 launch capital from Chris Mahaffey arrives next week to fund the product-to-market launch.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">80%</span><span class="metric-lbl">R.E.A.L. Holdings</span></div>
+<div class="metric"><span class="metric-val">$25K</span><span class="metric-lbl">Launch Capital (Funded)</span></div>
+<div class="metric"><span class="metric-val">Q3 2026</span><span class="metric-lbl">Go-To-Market</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Ownership</div>
+            <div class="dossier-value">R.E.A.L. Holdings LLC: 80% · iO2 Technologies: 20%</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">Health and wellness drops co-developed with iO2 Technologies leveraging iO2&#x27;s oxygenation and water science platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Launch Capital</div>
+            <div class="dossier-value">$25,000 from Chris Mahaffey (10% minority holder) arriving next week — designated to fund product-to-market launch</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">iO2 Synergy</div>
+            <div class="dossier-value">Developed alongside iO2&#x27;s ultra-oxygenated water platform · shared R&amp;D, formulation, and distribution infrastructure</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Distribution</div>
+            <div class="dossier-value">R.E.A.L. Holdings network + iO2&#x27;s retail pipeline (Target, Walmart, Kroger, Safeway via UNFI/KeHE, Amazon FBA)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Q2–Q3 Milestones</div>
+            <div class="dossier-value">Product formulation complete · Launch capital funded · Go-to-market activation Q3 2026</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier" id="v-pressure-partners" data-tag="wellness" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Wellness / Equipment</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">Pressure Partners</h3>
+          <p class="dossier-tagline">Hyperbaric &amp; wellness equipment partner for R.E.A.L. PT — machines made from Theis Tekton composites.</p>
+        </div>
+        <span class="dossier-status st-partner">STRATEGIC PARTNER</span>
+      </div>
+      <p class="dossier-summary">Exclusive equipment partner for R.E.A.L. PT &amp; Wellness, supplying hyperbaric, hypobaric &amp; wellness chambers plus the industry-leading multi-frequency light bed. Machines are manufactured from Theis Tekton advanced composite materials — vertically integrated from manufacturing through distribution to end-use.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">Theis Tekton</span><span class="metric-lbl">Composite Machines</span></div>
+<div class="metric"><span class="metric-val">Revenue Share</span><span class="metric-lbl">Acquisition Model</span></div>
+<div class="metric"><span class="metric-val">Exclusive</span><span class="metric-lbl">R.E.A.L. PT Partner</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partnership Role</div>
+            <div class="dossier-value">Exclusive equipment partner for R.E.A.L. PT &amp; Wellness — supplies hyperbaric, hypobaric &amp; wellness chambers + multi-frequency light beds</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Manufacturing Synergy</div>
+            <div class="dossier-value">Machines manufactured from Theis Tekton advanced composite materials (Parresia/Theis Tekton) — manufacture → distribute → deploy at R.E.A.L. PT</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Equipment</div>
+            <div class="dossier-value">Hypobaric chambers · Hyperbaric chambers · Wellness chambers · Industry-leading multi-frequency light bed · Full biohacking equipment lines</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Clients</div>
+            <div class="dossier-value">Physician offices · Longevity and wellness clinics · High-end spas · R.E.A.L. PT &amp; Wellness (flagship end-user)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Revenue Model</div>
+            <div class="dossier-value">Revenue-sharing program — &#x27;Save your capital for marketing!&#x27; No large upfront capital required</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://pressurepartnersinc.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-magwater" data-tag="energy" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-energy">Water / CleanTech</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">MagWater / Electro-Aeration Inc.</h3>
+          <p class="dossier-tagline">Engineered water infrastructure — 20+ year platform · North Shore Pittsburgh 3rd partner · $1M raise led by JS.</p>
+        </div>
+        <span class="dossier-status st-raising">ACTIVE — $1M Raise</span>
+      </div>
+      <p class="dossier-summary">Talbott Howard&#x27;s MagWater / Electro-Aeration is a 20+ year engineered water infrastructure platform brought into the R.E.A.L.-Theis North Shore Pittsburgh development as a third partner. Jonathan Swistock is personally leading their $1,000,000 raise.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$1M</span><span class="metric-lbl">Raise (JS-led)</span></div>
+<div class="metric"><span class="metric-val">20+ yr</span><span class="metric-lbl">Platform</span></div>
+<div class="metric"><span class="metric-val">North Shore</span><span class="metric-lbl">3rd Partner</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partnership Role</div>
+            <div class="dossier-value">Third partner on R.E.A.L.-Theis North Shore Pittsburgh development · Jonathan Swistock personally leading $1,000,000 raise</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Founder / President</div>
+            <div class="dossier-value">Talbott Howard — President, Co-Inventor &amp; Director · talbott@electroaeration.com · 901-734-3982</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Technology</div>
+            <div class="dossier-value">Nano-bubble production via electrolysis (DC-solar powered) · Hydrogen &amp; Oxygen nano-bubbles · Electro-Aeration catalytic water treatment platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Applications</div>
+            <div class="dossier-value">Water treatment · Agriculture · Energy · Environmental remediation · Animal husbandry · Industrial · Fracking/produced water (hundreds of thousands of BBLs/day licensed in TX)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Platform Vision</div>
+            <div class="dossier-value">Scalable engineered-water infrastructure platform — measurable gains in productivity, sustainability, resource efficiency, environmental outcomes over 20+ years</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Strategic Initiatives</div>
+            <div class="dossier-value">Commercial deployment expansion · Strategic capital partnerships · TSX public-market pathway (attorney Paul Crath, Crath Miller &amp; Xistris LLP) · Planet TV Studios 12-part series (in discussion)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Capital Ask</div>
+            <div class="dossier-value">$1,000,000 — Jonathan Swistock leading the raise · North Shore Pittsburgh integration + commercial deployment expansion</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://www.mag-water.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED -->
+<section id="featured">
+  <div class="section-inner">
+    <p class="section-label">Flagship Capital Events</p>
+    <h2 class="section-title">The Deals Driving <em>Q2</em></h2>
+    <p class="section-desc">The highest-priority capital events in the pipeline — the largest raises, the signed JV, and the most active lender and term-sheet discussions.</p>
+    <div class="dossier-list">
+      <article class="dossier featured" id="v-windward" data-tag="sba" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-sba">Logistics / Manufacturing Finance</span>
+          
+          <h3 class="dossier-name">Windward Enterprises / NewCo SBA Package</h3>
+          <p class="dossier-tagline">The largest single capital event in the Q2 pipeline — $73.8M equipment collateral, est. $59M SBA loan.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Lender Discussions</span>
+      </div>
+      <p class="dossier-summary">Windward Enterprises Inc. dba International Cargo West (Seal Beach CA, est. 1966) is a federally credentialed logistics company holding all four required federal licenses (NVOCC, OTI, TSA IAC, Licensed Customs Broker). Theis Industries contributes $73.8M in manufacturing equipment into a Windward-controlled NewCo, creating built-in equity at closing from the discount to appraised value.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$73.8M</span><span class="metric-lbl">Equipment Collateral</span></div>
+<div class="metric"><span class="metric-val">$59M</span><span class="metric-lbl">Est. SBA Loan @ 80%</span></div>
+<div class="metric"><span class="metric-val">47+</span><span class="metric-lbl">Equipment Assets</span></div>
+<div class="metric"><span class="metric-val">4</span><span class="metric-lbl">Federal Licenses</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Primary Borrower</div>
+            <div class="dossier-value">Windward Enterprises Inc. / NewCo — manages operations, bank accounts, lender reporting, repayment</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Asset Contributor</div>
+            <div class="dossier-value">Theis Industries Inc. — $73,803,419 in manufacturing equipment (47+ assets), tech IP/licenses, distribution rights</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Built-in Equity</div>
+            <div class="dossier-value">NewCo acquires Theis equipment at negotiated discount to appraised value — equity from spread at closing</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Windward Credentials</div>
+            <div class="dossier-value">NVOCC (FMC) + OTI + TSA IAC + Licensed Customs Broker — pre-screened by FMC, TSA, CBP; bonded + audited</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Windward Financials</div>
+            <div class="dossier-value">2022 revenue: $512,357 · Net income: $24,998 · P&amp;L 2022–2025 + 6 months bank statements on file</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Loan Programs</div>
+            <div class="dossier-value">SBA 7(a) · SBA 504 · USDA B&amp;I (up to $25M+) · KEDFA Direct Loan (KY) · ABL · Sale-Leaseback · Equipment Refinance</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Diligence Status</div>
+            <div class="dossier-value">Equipment schedule complete · Appraisal plan in progress · IP/license docs in prep · NewCo formation per lender guidance</div>
+          </div></div>
+        <div class="dossier-extra"><h4 class="extra-title">Equipment Collateral — Key Assets</h4><div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Asset</th><th class="num">Units</th><th class="num">Value</th><th>Category</th><th>Program</th></tr></thead>
+        <tbody><tr><td>Custom Hybrid Coater + Stäubli TX60 Robot</td><td class="num">1</td><td class="num gold">$25,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Custom Machine for Glass Coating</td><td class="num">1</td><td class="num gold">$15,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Custom Machine for Plastic Coating</td><td class="num">1</td><td class="num gold">$15,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Fusion Thermal Reactors (6 @ $1.7M ea)</td><td class="num">6</td><td class="num gold">$10,200,000</td><td>Thermal Processing</td><td class="muted">USDA B&amp;I</td></tr>
+<tr><td>Custom Glass Coating Machine (Unit 2)</td><td class="num">1</td><td class="num gold">$3,750,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Reactor Rebuild Parts</td><td class="num">1</td><td class="num gold">$1,000,000</td><td>Parts Inventory</td><td class="muted">USDA B&amp;I / SBA 7(a)</td></tr>
+<tr><td>Hybrid Coater — Post Treatment Module</td><td class="num">1</td><td class="num gold">$825,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Hybrid Coater — Transfer Pods (×3)</td><td class="num">3</td><td class="num gold">$1,600,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Custom Glass Coating Machine (Unit 1)</td><td class="num">1</td><td class="num gold">$550,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Generator, Pumps, Lathes, Lab/Safety</td><td class="num">47+</td><td class="num gold">~$476,419</td><td>Various</td><td class="muted">SBA 7(a) / KEDFA</td></tr>
+<tr class="total-row"><td><strong>TOTAL</strong></td><td class="num"><strong>47+</strong></td><td class="num gold"><strong>$73,803,419</strong></td><td colspan="2"><strong>Multi-program · 80% advance ≈ $59M loan</strong></td></tr></tbody>
+      </table>
+    </div></div>
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-xtt" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Hazmat / Battery Safety</span>
+          
+          <h3 class="dossier-name">Xtreme Transport Technologies (XTT)</h3>
+          <p class="dossier-tagline">The only solution in the world for mass bulk lithium battery transport with full safety compliance.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Series 1 Open</span>
+      </div>
+      <p class="dossier-summary">XTT containers are built with Theis Tekton &#x27;Liquid Kevlar&#x27; polyurea — fireproof, blast-proof, with toxic-fume containment and thermal-runaway protection. The $6B+ U.S. lithium battery shipping market is growing double-digits from EV expansion and new federal safety rules.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$10M</span><span class="metric-lbl">Series 1 Raise</span></div>
+<div class="metric"><span class="metric-val">$6B+</span><span class="metric-lbl">Market Size</span></div>
+<div class="metric"><span class="metric-val">$311M</span><span class="metric-lbl">Yr 5 Net Income</span></div>
+<div class="metric"><span class="metric-val">#1</span><span class="metric-lbl">Only Compliant Solution</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Core Technology</div>
+            <div class="dossier-value">Theis Tekton &#x27;Liquid Kevlar&#x27; polyurea — fireproof, blast-proof, toxic fume containment, thermal runaway protection</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Competitive Edge</div>
+            <div class="dossier-value">ONLY solution in the world for mass bulk lithium battery transport with full safety compliance</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Target Clients</div>
+            <div class="dossier-value">FedEx · UPS · DHL · Military contracts · Commercial / industrial / energy logistics</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$6B+ U.S. lithium battery shipping &amp; compliance · Double-digit CAGR from EV expansion + new federal safety rules</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$10M Series 1 — PHMSA third-party validation, testing, marketing, small-scale manufacturing</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">6 Revenue Streams</div>
+            <div class="dossier-value">Container sales · Financial contract bonuses · IoT/asset management fees · Training &amp; certification · R&amp;D support · After-sales services</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Leadership</div>
+            <div class="dossier-value">HQ: Central Texas · CEO: Jessica Theis · CSO: Jason Theis (inventor)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Year 5 Net Income</div>
+            <div class="dossier-value">$311,300,000 (conservative projection)</div>
+          </div></div>
+        <div class="dossier-extra"><h4 class="extra-title">5-Year Pro Forma ($M)</h4><div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Year</th><th class="num">Revenue</th><th class="num">COGS</th><th class="num">EBITDA</th><th class="num">Net Income</th></tr></thead>
+        <tbody><tr><td><strong>Yr 1</strong></td><td class="num">$$17.66M</td><td class="num">$$8.17M</td><td class="num">$$2.50M</td><td class="num gold">$$1.45M</td></tr>
+<tr><td><strong>Yr 2</strong></td><td class="num">$$321.82M</td><td class="num">$$210.17M</td><td class="num">$$88.60M</td><td class="num gold">$$68.42M</td></tr>
+<tr><td><strong>Yr 3</strong></td><td class="num">$$420.23M</td><td class="num">$$247.62M</td><td class="num">$$145.68M</td><td class="num gold">$$113.51M</td></tr>
+<tr><td><strong>Yr 4</strong></td><td class="num">$$585.29M</td><td class="num">$$314.78M</td><td class="num">$$238.84M</td><td class="num gold">$$188.16M</td></tr>
+<tr><td><strong>Yr 5</strong></td><td class="num">$$869.96M</td><td class="num">$$435.23M</td><td class="num">$$394.05M</td><td class="num gold">$$311.30M</td></tr>
+</tbody>
+      </table>
+    </div></div>
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-tpp" data-tag="development" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-development">Utility Infrastructure</span>
+          
+          <h3 class="dossier-name">Tekton Pole &amp; Pipe (TPP)</h3>
+          <p class="dossier-tagline">Fireproof utility poles ranked #1 across 30+ dimensions — $50B+ market, $25M raise.</p>
+        </div>
+        <span class="dossier-status st-raising">PRE-REVENUE — Raising</span>
+      </div>
+      <p class="dossier-summary">TPP produces a 40-ft Class 4 fireproof composite utility pole every 5 minutes — 84 poles per 8-hour shift, 1,000 poles in under two weeks (FEMA minimum order). Fire/rot/termite/UV/hurricane resistant with a 75+ year lifespan and dramatically lower carbon footprint.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$25M</span><span class="metric-lbl">Raise</span></div>
+<div class="metric"><span class="metric-val">$50B+</span><span class="metric-lbl">Market</span></div>
+<div class="metric"><span class="metric-val">~$2B</span><span class="metric-lbl">Yr 5 Revenue</span></div>
+<div class="metric"><span class="metric-val">#1</span><span class="metric-lbl">Across 30+ Dimensions</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Production</div>
+            <div class="dossier-value">40-ft Class 4 pole every 5 minutes · 84 poles/8-hr shift · 1,000 poles in under 2 weeks (FEMA minimum order)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Performance</div>
+            <div class="dossier-value">Fire/rot/termite/UV/hurricane resistant · 75+ yr lifespan · Zero water · 330 CO2 units/1,000 poles vs 867–1,460 competitors · Zero VOCs · Recyclable</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Competitive Rank</div>
+            <div class="dossier-value">#1 overall vs composite/fiberglass, concrete (static + pre-stressed), steel, wood (Penta + CCA) across 30+ dimensions</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$50B+ utility industry · 3.2% CAGR · Severe pole shortage for grid replacement, wildfire hardening, disaster recovery</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$25M — 40% CapEx · 58% ops/overhead · 2% 3rd-party validation · Break-even 4 months from production start</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Financials</div>
+            <div class="dossier-value">Gross margin 40%+ · Each line: $10M · Year 5 revenue ~$2B · 12% APR return target</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Locations</div>
+            <div class="dossier-value">San Antonio TX · Little Rock AR · Paradise Regional Industrial Park, Muhlenberg County KY</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Walmart Alignment</div>
+            <div class="dossier-value">Recyclable · Zero VOCs · Aligned with Project Gigaton Giga Guru supplier requirements</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-ky-platform" data-tag="energy" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-energy">CleanTech / Infrastructure</span>
+          
+          <h3 class="dossier-name">Kentucky Industrial Platform — Paradise Regional Industrial Park</h3>
+          <p class="dossier-tagline">Muhlenberg County, KY — $74M total. LFG Data Center + REAL ECO + XTT + TPP + REAL Housing on one campus.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Grant Deadlines Jun/Jul</span>
+      </div>
+      <p class="dossier-summary">Paradise Regional Industrial Park is the convergence point of the entire Theis Industries and R.E.A.L. Holdings manufacturing ecosystem — landfill-gas powered data center + bitcoin + Walmart Bio-Trey + composite manufacturing + workforce housing, with a $375M annual profit potential at statewide scale.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$74M</span><span class="metric-lbl">Total Platform</span></div>
+<div class="metric"><span class="metric-val">$375M</span><span class="metric-lbl">Statewide Annual Profit</span></div>
+<div class="metric"><span class="metric-val">3,300</span><span class="metric-lbl">KY Jobs</span></div>
+<div class="metric"><span class="metric-val">$2.9B</span><span class="metric-lbl">Federal Credit Value</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">KY LFG Data Center — Phase 1 (White Plains)</div>
+            <div class="dossier-value">$65K/day NET · $23.7M/yr · 4 MW LFG · 0.39 BTC/day ($23K/day) · 50K Bio-Trey pallets/day ($12.5K/day) · $24.7K/day federal credits (RINs+ITC+Carbon) · 400 direct jobs</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Statewide (47 LFG Sites)</div>
+            <div class="dossier-value">188 MW · $375M annual profit · 3,300 Daimler jobs · $500M state tax value · $2.9B federal credit value</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Federal Credit Stack</div>
+            <div class="dossier-value">ITC Biomass $45/ton · PTC $0.02/kWh · RIN $10/MMBtu · Carbon Capture 45Q $85/ton CO2e · KY Jobs Credit $500/job</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Daimler BE&amp;NE Integration</div>
+            <div class="dossier-value">Saves 2,100 Gastonia NC jobs · Creates 3,300 KY jobs · White Plains: FUSO eCanter (400) · Muhlenberg: Freightliner eCascadia (500) · Daviess: Mercedes eActros (300)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Walmart Bio-Trey</div>
+            <div class="dossier-value">5B trays/yr nationally = $1.25B Walmart contracts · 587K tons/yr KY = $150M Walmart + $45M Daimler · Aligns with 2028 Project Gigaton mandates</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">REAL ECO Manufacturing</div>
+            <div class="dossier-value">$35M Phase 1 · Hemp/Theis Tekton composites — pellets, produce trays, rigid packaging, building panels · No PVC/polystyrene · ~200 jobs · Adjacent to BE&amp;E $20M anchor</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">REAL Housing</div>
+            <div class="dossier-value">Workforce housing for industrial park workers — built with REAL ECO Theis Tekton composite panels</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">West Fraser Biomass</div>
+            <div class="dossier-value">1.2M tons/yr KY wood diverted · $62M/yr tax credits</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Phase 4 National</div>
+            <div class="dossier-value">20-state · 400 MW · 39 BTC/day · 25,000 BE&amp;NE jobs · $1.25B Walmart contracts</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">State Partnership</div>
+            <div class="dossier-value">$250M KY State infrastructure RFP · 1.5% state equity offered · $32M Phase 1 CapEx</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-real-pt" data-tag="wellness" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Healthcare / HBOT</span>
+          
+          <h3 class="dossier-name">R.E.A.L. PT &amp; Wellness</h3>
+          <p class="dossier-tagline">PT + HBOT + Stem Cell + Red Light + Aquatic — 90% JS / 10% CM · $46.7M pre-money · UBS term sheet in hand.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — UBS Term Sheet</span>
+      </div>
+      <p class="dossier-summary">The flagship R.E.A.L. PT &amp; Wellness brick-and-mortar clinic opens in Los Angeles as Jonathan relocates to LA full time, positioning the venture at the epicenter of the wellness, longevity, and hyperbaric therapy market. 39 revenue streams vs the 3–5 industry average.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$7M</span><span class="metric-lbl">Raise (15%)</span></div>
+<div class="metric"><span class="metric-val">$46.7M</span><span class="metric-lbl">Pre-Money</span></div>
+<div class="metric"><span class="metric-val">39</span><span class="metric-lbl">Revenue Streams</span></div>
+<div class="metric"><span class="metric-val">LA</span><span class="metric-lbl">Flagship Clinic</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Ownership</div>
+            <div class="dossier-value">Jonathan Swistock: 90% · Chris Mahaffey: 10% (passive minority — no operational concerns)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Flagship Location</div>
+            <div class="dossier-value">Los Angeles, CA — Jonathan relocating to LA full time; first R.E.A.L. PT &amp; Wellness brick-and-mortar clinic</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Services</div>
+            <div class="dossier-value">Physical therapy · Hyperbaric oxygen (2.5 ATA) · Stem cell · Red light therapy · Aquatic therapy · 39 revenue streams</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Equipment Partner</div>
+            <div class="dossier-value">Pressure Partners — hyperbaric/hypobaric &amp; wellness chambers + multi-frequency light beds; Theis Tekton composites; revenue-share model (no large upfront capital)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Valuation</div>
+            <div class="dossier-value">$46.7M pre-money</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$7M for 15% equity growth round</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">UBS Term Sheet</div>
+            <div class="dossier-value">Dan Violette (UBS) · Broker Frank Perroni — term sheet in hand</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Cap Sherpa Engaged</div>
+            <div class="dossier-value">VC raise facilitation — data room live</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">KY HBOT for Vets</div>
+            <div class="dossier-value">$1.5M state-funded · HB 369 passed 93-0</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hub / Spoke</div>
+            <div class="dossier-value">Hub: $150K–$250K startup · Spoke: $59K · 39 revenue streams vs 3–5 industry avg</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">TAM</div>
+            <div class="dossier-value">$53B PT + $51.65B regenerative medicine = $104.65B combined</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">EBITDA</div>
+            <div class="dossier-value">48–54% projected vs 18–28% industry average</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Grant Pipeline</div>
+            <div class="dossier-value">$582M+ identified (41 HRSA + 373 NSF programs)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Data Room</div>
+            <div class="dossier-value">drive.google.com/drive/folders/1JfefoVRO7_eWPuG_qndUQKSAfOtZai-S</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://real-pt.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier featured" id="v-io2" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Functional Beverage</span>
+          
+          <h3 class="dossier-name">iO2 Technologies / DrinkiO2</h3>
+          <p class="dossier-tagline">Ultra-oxygenated water — Jonathan is CEO with 20% equity · first production July 15, 2026.</p>
+        </div>
+        <span class="dossier-status st-active">LAUNCH — Jul 15, 2026</span>
+      </div>
+      <p class="dossier-summary">60+ mg/L dissolved O2, 9.0 pH, zero sugar/additives, 100% plastic-free, patent held. iO2 anchors a network of extensions — Green Drops, iO2 Hawaii, and GCC distribution via the Theis × Al Tasnim Oman JV.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">20%</span><span class="metric-lbl">JS Equity / CEO</span></div>
+<div class="metric"><span class="metric-val">Jul 15</span><span class="metric-lbl">First Production</span></div>
+<div class="metric"><span class="metric-val">$250B+</span><span class="metric-lbl">Market</span></div>
+<div class="metric"><span class="metric-val">60+ mg/L</span><span class="metric-lbl">Dissolved O2</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">CEO (appointed by Travis Basham, Co-Founder) · 20% equity</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">60+ mg/L dissolved O2 · 9.0 pH · zero sugar/additives · 100% plastic-free · patent held</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">First Production</div>
+            <div class="dossier-value">July 15, 2026</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Retail</div>
+            <div class="dossier-value">Target · Walmart · Kroger · Safeway (via UNFI/KeHE) · LA Fitness · Equinox · Amazon FBA</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$250B+ functional hydration · Comps: Celsius $10B, BODYARMOR $5.6B (Coca-Cola)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Green Drops JV</div>
+            <div class="dossier-value">R.E.A.L. Holdings 80% / iO2 20% — health &amp; wellness drops co-developed on iO2 platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hawaii Extension</div>
+            <div class="dossier-value">iO2 Hawaii LLC (iO2 80% / Hana Ranch 20%) — Maui bottling + distribution hub</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">GCC Extension</div>
+            <div class="dossier-value">iO2 GCC distribution via Theis × Al Tasnim (Oman) $2.4B partnership</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://io2-water.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier featured" id="v-al-tasnim" data-tag="international" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-international">International</span>
+          
+          <h3 class="dossier-name">Theis × Al Tasnim Group (Oman)</h3>
+          <p class="dossier-tagline">$2.4B 20-year JV · 5 business streams · GCC market · Jonathan = partnership lead.</p>
+        </div>
+        <span class="dossier-status st-signed">ACTIVE — SIGNED</span>
+      </div>
+      <p class="dossier-summary">A signed $2.4B, 20-year joint venture with Al Tasnim Group — 40+ years operating with 65% GRC market share in Oman — spanning five business streams across the GCC. Jonathan Swistock is the partnership lead.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$2.4B</span><span class="metric-lbl">20-Yr JV</span></div>
+<div class="metric"><span class="metric-val">5</span><span class="metric-lbl">Business Streams</span></div>
+<div class="metric"><span class="metric-val">65%</span><span class="metric-lbl">Oman GRC Share</span></div>
+<div class="metric"><span class="metric-val">SIGNED</span><span class="metric-lbl">Status</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partner</div>
+            <div class="dossier-value">Al Tasnim Group — 40+ years operating · 65% GRC market share in Oman</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Value</div>
+            <div class="dossier-value">$2,400,000,000 over 20 years</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">5 Streams</div>
+            <div class="dossier-value">Theis Construction/Tekton materials · Surface coatings tech · Armoris Defense distribution · iO2 GCC distribution · Pure Defense GCC distribution · Engineering services</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">Partnership Lead — jons@drinkio2.com</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://theis-altasnim-portal.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+    </div>
+  </div>
+</section>
+
+<!-- ALL VENTURES -->
+<section id="ventures" class="alt-bg">
+  <div class="section-inner">
+    <p class="section-label">Complete Portfolio</p>
+    <h2 class="section-title">All 20 Venture <em>Dossiers</em></h2>
+    <p class="section-desc">Every venture in the portfolio, fully documented. Filter by sector, then expand any card for the complete detail — financials, equipment schedules, ownership, market sizing, milestones, and contacts.</p>
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All Ventures</button>
+      <button class="filter-btn" data-filter="new">★ New This Quarter</button>
+      <button class="filter-btn" data-filter="wellness">Wellness</button>
+      <button class="filter-btn" data-filter="technology">Technology</button>
+      <button class="filter-btn" data-filter="energy">Energy / CleanTech</button>
+      <button class="filter-btn" data-filter="real-estate">Real Estate</button>
+      <button class="filter-btn" data-filter="international">International</button>
+      <button class="filter-btn" data-filter="defense">Defense</button>
+      <button class="filter-btn" data-filter="media">Media</button>
+      <button class="filter-btn" data-filter="development">Infrastructure</button>
+      <button class="filter-btn" data-filter="sba">SBA / Finance</button>
+    </div>
+    <div class="dossier-list" id="ventureList">
+      <article class="dossier featured" id="v-windward" data-tag="sba" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-sba">Logistics / Manufacturing Finance</span>
+          
+          <h3 class="dossier-name">Windward Enterprises / NewCo SBA Package</h3>
+          <p class="dossier-tagline">The largest single capital event in the Q2 pipeline — $73.8M equipment collateral, est. $59M SBA loan.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Lender Discussions</span>
+      </div>
+      <p class="dossier-summary">Windward Enterprises Inc. dba International Cargo West (Seal Beach CA, est. 1966) is a federally credentialed logistics company holding all four required federal licenses (NVOCC, OTI, TSA IAC, Licensed Customs Broker). Theis Industries contributes $73.8M in manufacturing equipment into a Windward-controlled NewCo, creating built-in equity at closing from the discount to appraised value.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$73.8M</span><span class="metric-lbl">Equipment Collateral</span></div>
+<div class="metric"><span class="metric-val">$59M</span><span class="metric-lbl">Est. SBA Loan @ 80%</span></div>
+<div class="metric"><span class="metric-val">47+</span><span class="metric-lbl">Equipment Assets</span></div>
+<div class="metric"><span class="metric-val">4</span><span class="metric-lbl">Federal Licenses</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Primary Borrower</div>
+            <div class="dossier-value">Windward Enterprises Inc. / NewCo — manages operations, bank accounts, lender reporting, repayment</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Asset Contributor</div>
+            <div class="dossier-value">Theis Industries Inc. — $73,803,419 in manufacturing equipment (47+ assets), tech IP/licenses, distribution rights</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Built-in Equity</div>
+            <div class="dossier-value">NewCo acquires Theis equipment at negotiated discount to appraised value — equity from spread at closing</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Windward Credentials</div>
+            <div class="dossier-value">NVOCC (FMC) + OTI + TSA IAC + Licensed Customs Broker — pre-screened by FMC, TSA, CBP; bonded + audited</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Windward Financials</div>
+            <div class="dossier-value">2022 revenue: $512,357 · Net income: $24,998 · P&amp;L 2022–2025 + 6 months bank statements on file</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Loan Programs</div>
+            <div class="dossier-value">SBA 7(a) · SBA 504 · USDA B&amp;I (up to $25M+) · KEDFA Direct Loan (KY) · ABL · Sale-Leaseback · Equipment Refinance</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Diligence Status</div>
+            <div class="dossier-value">Equipment schedule complete · Appraisal plan in progress · IP/license docs in prep · NewCo formation per lender guidance</div>
+          </div></div>
+        <div class="dossier-extra"><h4 class="extra-title">Equipment Collateral — Key Assets</h4><div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Asset</th><th class="num">Units</th><th class="num">Value</th><th>Category</th><th>Program</th></tr></thead>
+        <tbody><tr><td>Custom Hybrid Coater + Stäubli TX60 Robot</td><td class="num">1</td><td class="num gold">$25,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Custom Machine for Glass Coating</td><td class="num">1</td><td class="num gold">$15,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Custom Machine for Plastic Coating</td><td class="num">1</td><td class="num gold">$15,000,000</td><td>Proprietary Coating</td><td class="muted">USDA B&amp;I / SBA 504</td></tr>
+<tr><td>Fusion Thermal Reactors (6 @ $1.7M ea)</td><td class="num">6</td><td class="num gold">$10,200,000</td><td>Thermal Processing</td><td class="muted">USDA B&amp;I</td></tr>
+<tr><td>Custom Glass Coating Machine (Unit 2)</td><td class="num">1</td><td class="num gold">$3,750,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Reactor Rebuild Parts</td><td class="num">1</td><td class="num gold">$1,000,000</td><td>Parts Inventory</td><td class="muted">USDA B&amp;I / SBA 7(a)</td></tr>
+<tr><td>Hybrid Coater — Post Treatment Module</td><td class="num">1</td><td class="num gold">$825,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Hybrid Coater — Transfer Pods (×3)</td><td class="num">3</td><td class="num gold">$1,600,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Custom Glass Coating Machine (Unit 1)</td><td class="num">1</td><td class="num gold">$550,000</td><td>Proprietary Coating</td><td class="muted">SBA 504</td></tr>
+<tr><td>Generator, Pumps, Lathes, Lab/Safety</td><td class="num">47+</td><td class="num gold">~$476,419</td><td>Various</td><td class="muted">SBA 7(a) / KEDFA</td></tr>
+<tr class="total-row"><td><strong>TOTAL</strong></td><td class="num"><strong>47+</strong></td><td class="num gold"><strong>$73,803,419</strong></td><td colspan="2"><strong>Multi-program · 80% advance ≈ $59M loan</strong></td></tr></tbody>
+      </table>
+    </div></div>
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-xtt" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Hazmat / Battery Safety</span>
+          
+          <h3 class="dossier-name">Xtreme Transport Technologies (XTT)</h3>
+          <p class="dossier-tagline">The only solution in the world for mass bulk lithium battery transport with full safety compliance.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Series 1 Open</span>
+      </div>
+      <p class="dossier-summary">XTT containers are built with Theis Tekton &#x27;Liquid Kevlar&#x27; polyurea — fireproof, blast-proof, with toxic-fume containment and thermal-runaway protection. The $6B+ U.S. lithium battery shipping market is growing double-digits from EV expansion and new federal safety rules.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$10M</span><span class="metric-lbl">Series 1 Raise</span></div>
+<div class="metric"><span class="metric-val">$6B+</span><span class="metric-lbl">Market Size</span></div>
+<div class="metric"><span class="metric-val">$311M</span><span class="metric-lbl">Yr 5 Net Income</span></div>
+<div class="metric"><span class="metric-val">#1</span><span class="metric-lbl">Only Compliant Solution</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Core Technology</div>
+            <div class="dossier-value">Theis Tekton &#x27;Liquid Kevlar&#x27; polyurea — fireproof, blast-proof, toxic fume containment, thermal runaway protection</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Competitive Edge</div>
+            <div class="dossier-value">ONLY solution in the world for mass bulk lithium battery transport with full safety compliance</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Target Clients</div>
+            <div class="dossier-value">FedEx · UPS · DHL · Military contracts · Commercial / industrial / energy logistics</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$6B+ U.S. lithium battery shipping &amp; compliance · Double-digit CAGR from EV expansion + new federal safety rules</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$10M Series 1 — PHMSA third-party validation, testing, marketing, small-scale manufacturing</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">6 Revenue Streams</div>
+            <div class="dossier-value">Container sales · Financial contract bonuses · IoT/asset management fees · Training &amp; certification · R&amp;D support · After-sales services</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Leadership</div>
+            <div class="dossier-value">HQ: Central Texas · CEO: Jessica Theis · CSO: Jason Theis (inventor)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Year 5 Net Income</div>
+            <div class="dossier-value">$311,300,000 (conservative projection)</div>
+          </div></div>
+        <div class="dossier-extra"><h4 class="extra-title">5-Year Pro Forma ($M)</h4><div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>Year</th><th class="num">Revenue</th><th class="num">COGS</th><th class="num">EBITDA</th><th class="num">Net Income</th></tr></thead>
+        <tbody><tr><td><strong>Yr 1</strong></td><td class="num">$$17.66M</td><td class="num">$$8.17M</td><td class="num">$$2.50M</td><td class="num gold">$$1.45M</td></tr>
+<tr><td><strong>Yr 2</strong></td><td class="num">$$321.82M</td><td class="num">$$210.17M</td><td class="num">$$88.60M</td><td class="num gold">$$68.42M</td></tr>
+<tr><td><strong>Yr 3</strong></td><td class="num">$$420.23M</td><td class="num">$$247.62M</td><td class="num">$$145.68M</td><td class="num gold">$$113.51M</td></tr>
+<tr><td><strong>Yr 4</strong></td><td class="num">$$585.29M</td><td class="num">$$314.78M</td><td class="num">$$238.84M</td><td class="num gold">$$188.16M</td></tr>
+<tr><td><strong>Yr 5</strong></td><td class="num">$$869.96M</td><td class="num">$$435.23M</td><td class="num">$$394.05M</td><td class="num gold">$$311.30M</td></tr>
+</tbody>
+      </table>
+    </div></div>
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-tpp" data-tag="development" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-development">Utility Infrastructure</span>
+          
+          <h3 class="dossier-name">Tekton Pole &amp; Pipe (TPP)</h3>
+          <p class="dossier-tagline">Fireproof utility poles ranked #1 across 30+ dimensions — $50B+ market, $25M raise.</p>
+        </div>
+        <span class="dossier-status st-raising">PRE-REVENUE — Raising</span>
+      </div>
+      <p class="dossier-summary">TPP produces a 40-ft Class 4 fireproof composite utility pole every 5 minutes — 84 poles per 8-hour shift, 1,000 poles in under two weeks (FEMA minimum order). Fire/rot/termite/UV/hurricane resistant with a 75+ year lifespan and dramatically lower carbon footprint.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$25M</span><span class="metric-lbl">Raise</span></div>
+<div class="metric"><span class="metric-val">$50B+</span><span class="metric-lbl">Market</span></div>
+<div class="metric"><span class="metric-val">~$2B</span><span class="metric-lbl">Yr 5 Revenue</span></div>
+<div class="metric"><span class="metric-val">#1</span><span class="metric-lbl">Across 30+ Dimensions</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Production</div>
+            <div class="dossier-value">40-ft Class 4 pole every 5 minutes · 84 poles/8-hr shift · 1,000 poles in under 2 weeks (FEMA minimum order)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Performance</div>
+            <div class="dossier-value">Fire/rot/termite/UV/hurricane resistant · 75+ yr lifespan · Zero water · 330 CO2 units/1,000 poles vs 867–1,460 competitors · Zero VOCs · Recyclable</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Competitive Rank</div>
+            <div class="dossier-value">#1 overall vs composite/fiberglass, concrete (static + pre-stressed), steel, wood (Penta + CCA) across 30+ dimensions</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$50B+ utility industry · 3.2% CAGR · Severe pole shortage for grid replacement, wildfire hardening, disaster recovery</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$25M — 40% CapEx · 58% ops/overhead · 2% 3rd-party validation · Break-even 4 months from production start</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Financials</div>
+            <div class="dossier-value">Gross margin 40%+ · Each line: $10M · Year 5 revenue ~$2B · 12% APR return target</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Locations</div>
+            <div class="dossier-value">San Antonio TX · Little Rock AR · Paradise Regional Industrial Park, Muhlenberg County KY</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Walmart Alignment</div>
+            <div class="dossier-value">Recyclable · Zero VOCs · Aligned with Project Gigaton Giga Guru supplier requirements</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-ky-platform" data-tag="energy" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-energy">CleanTech / Infrastructure</span>
+          
+          <h3 class="dossier-name">Kentucky Industrial Platform — Paradise Regional Industrial Park</h3>
+          <p class="dossier-tagline">Muhlenberg County, KY — $74M total. LFG Data Center + REAL ECO + XTT + TPP + REAL Housing on one campus.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Grant Deadlines Jun/Jul</span>
+      </div>
+      <p class="dossier-summary">Paradise Regional Industrial Park is the convergence point of the entire Theis Industries and R.E.A.L. Holdings manufacturing ecosystem — landfill-gas powered data center + bitcoin + Walmart Bio-Trey + composite manufacturing + workforce housing, with a $375M annual profit potential at statewide scale.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$74M</span><span class="metric-lbl">Total Platform</span></div>
+<div class="metric"><span class="metric-val">$375M</span><span class="metric-lbl">Statewide Annual Profit</span></div>
+<div class="metric"><span class="metric-val">3,300</span><span class="metric-lbl">KY Jobs</span></div>
+<div class="metric"><span class="metric-val">$2.9B</span><span class="metric-lbl">Federal Credit Value</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">KY LFG Data Center — Phase 1 (White Plains)</div>
+            <div class="dossier-value">$65K/day NET · $23.7M/yr · 4 MW LFG · 0.39 BTC/day ($23K/day) · 50K Bio-Trey pallets/day ($12.5K/day) · $24.7K/day federal credits (RINs+ITC+Carbon) · 400 direct jobs</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Statewide (47 LFG Sites)</div>
+            <div class="dossier-value">188 MW · $375M annual profit · 3,300 Daimler jobs · $500M state tax value · $2.9B federal credit value</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Federal Credit Stack</div>
+            <div class="dossier-value">ITC Biomass $45/ton · PTC $0.02/kWh · RIN $10/MMBtu · Carbon Capture 45Q $85/ton CO2e · KY Jobs Credit $500/job</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Daimler BE&amp;NE Integration</div>
+            <div class="dossier-value">Saves 2,100 Gastonia NC jobs · Creates 3,300 KY jobs · White Plains: FUSO eCanter (400) · Muhlenberg: Freightliner eCascadia (500) · Daviess: Mercedes eActros (300)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Walmart Bio-Trey</div>
+            <div class="dossier-value">5B trays/yr nationally = $1.25B Walmart contracts · 587K tons/yr KY = $150M Walmart + $45M Daimler · Aligns with 2028 Project Gigaton mandates</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">REAL ECO Manufacturing</div>
+            <div class="dossier-value">$35M Phase 1 · Hemp/Theis Tekton composites — pellets, produce trays, rigid packaging, building panels · No PVC/polystyrene · ~200 jobs · Adjacent to BE&amp;E $20M anchor</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">REAL Housing</div>
+            <div class="dossier-value">Workforce housing for industrial park workers — built with REAL ECO Theis Tekton composite panels</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">West Fraser Biomass</div>
+            <div class="dossier-value">1.2M tons/yr KY wood diverted · $62M/yr tax credits</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Phase 4 National</div>
+            <div class="dossier-value">20-state · 400 MW · 39 BTC/day · 25,000 BE&amp;NE jobs · $1.25B Walmart contracts</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">State Partnership</div>
+            <div class="dossier-value">$250M KY State infrastructure RFP · 1.5% state equity offered · $32M Phase 1 CapEx</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier featured" id="v-real-pt" data-tag="wellness" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Healthcare / HBOT</span>
+          
+          <h3 class="dossier-name">R.E.A.L. PT &amp; Wellness</h3>
+          <p class="dossier-tagline">PT + HBOT + Stem Cell + Red Light + Aquatic — 90% JS / 10% CM · $46.7M pre-money · UBS term sheet in hand.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — UBS Term Sheet</span>
+      </div>
+      <p class="dossier-summary">The flagship R.E.A.L. PT &amp; Wellness brick-and-mortar clinic opens in Los Angeles as Jonathan relocates to LA full time, positioning the venture at the epicenter of the wellness, longevity, and hyperbaric therapy market. 39 revenue streams vs the 3–5 industry average.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$7M</span><span class="metric-lbl">Raise (15%)</span></div>
+<div class="metric"><span class="metric-val">$46.7M</span><span class="metric-lbl">Pre-Money</span></div>
+<div class="metric"><span class="metric-val">39</span><span class="metric-lbl">Revenue Streams</span></div>
+<div class="metric"><span class="metric-val">LA</span><span class="metric-lbl">Flagship Clinic</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Ownership</div>
+            <div class="dossier-value">Jonathan Swistock: 90% · Chris Mahaffey: 10% (passive minority — no operational concerns)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Flagship Location</div>
+            <div class="dossier-value">Los Angeles, CA — Jonathan relocating to LA full time; first R.E.A.L. PT &amp; Wellness brick-and-mortar clinic</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Services</div>
+            <div class="dossier-value">Physical therapy · Hyperbaric oxygen (2.5 ATA) · Stem cell · Red light therapy · Aquatic therapy · 39 revenue streams</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Equipment Partner</div>
+            <div class="dossier-value">Pressure Partners — hyperbaric/hypobaric &amp; wellness chambers + multi-frequency light beds; Theis Tekton composites; revenue-share model (no large upfront capital)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Valuation</div>
+            <div class="dossier-value">$46.7M pre-money</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise</div>
+            <div class="dossier-value">$7M for 15% equity growth round</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">UBS Term Sheet</div>
+            <div class="dossier-value">Dan Violette (UBS) · Broker Frank Perroni — term sheet in hand</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Cap Sherpa Engaged</div>
+            <div class="dossier-value">VC raise facilitation — data room live</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">KY HBOT for Vets</div>
+            <div class="dossier-value">$1.5M state-funded · HB 369 passed 93-0</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hub / Spoke</div>
+            <div class="dossier-value">Hub: $150K–$250K startup · Spoke: $59K · 39 revenue streams vs 3–5 industry avg</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">TAM</div>
+            <div class="dossier-value">$53B PT + $51.65B regenerative medicine = $104.65B combined</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">EBITDA</div>
+            <div class="dossier-value">48–54% projected vs 18–28% industry average</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Grant Pipeline</div>
+            <div class="dossier-value">$582M+ identified (41 HRSA + 373 NSF programs)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Data Room</div>
+            <div class="dossier-value">drive.google.com/drive/folders/1JfefoVRO7_eWPuG_qndUQKSAfOtZai-S</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://real-pt.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier featured" id="v-io2" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Functional Beverage</span>
+          
+          <h3 class="dossier-name">iO2 Technologies / DrinkiO2</h3>
+          <p class="dossier-tagline">Ultra-oxygenated water — Jonathan is CEO with 20% equity · first production July 15, 2026.</p>
+        </div>
+        <span class="dossier-status st-active">LAUNCH — Jul 15, 2026</span>
+      </div>
+      <p class="dossier-summary">60+ mg/L dissolved O2, 9.0 pH, zero sugar/additives, 100% plastic-free, patent held. iO2 anchors a network of extensions — Green Drops, iO2 Hawaii, and GCC distribution via the Theis × Al Tasnim Oman JV.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">20%</span><span class="metric-lbl">JS Equity / CEO</span></div>
+<div class="metric"><span class="metric-val">Jul 15</span><span class="metric-lbl">First Production</span></div>
+<div class="metric"><span class="metric-val">$250B+</span><span class="metric-lbl">Market</span></div>
+<div class="metric"><span class="metric-val">60+ mg/L</span><span class="metric-lbl">Dissolved O2</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">CEO (appointed by Travis Basham, Co-Founder) · 20% equity</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">60+ mg/L dissolved O2 · 9.0 pH · zero sugar/additives · 100% plastic-free · patent held</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">First Production</div>
+            <div class="dossier-value">July 15, 2026</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Retail</div>
+            <div class="dossier-value">Target · Walmart · Kroger · Safeway (via UNFI/KeHE) · LA Fitness · Equinox · Amazon FBA</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">$250B+ functional hydration · Comps: Celsius $10B, BODYARMOR $5.6B (Coca-Cola)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Green Drops JV</div>
+            <div class="dossier-value">R.E.A.L. Holdings 80% / iO2 20% — health &amp; wellness drops co-developed on iO2 platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hawaii Extension</div>
+            <div class="dossier-value">iO2 Hawaii LLC (iO2 80% / Hana Ranch 20%) — Maui bottling + distribution hub</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">GCC Extension</div>
+            <div class="dossier-value">iO2 GCC distribution via Theis × Al Tasnim (Oman) $2.4B partnership</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://io2-water.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-green-drops" data-tag="wellness" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Health / Wellness</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">Green Drops</h3>
+          <p class="dossier-tagline">Health &amp; wellness drops — R.E.A.L. Holdings 80% + iO2 Technologies · $25K launch capital funded.</p>
+        </div>
+        <span class="dossier-status st-active">LAUNCHING — Funded</span>
+      </div>
+      <p class="dossier-summary">A new health and wellness drops product co-developed with iO2 Technologies, leveraging iO2&#x27;s oxygenation and water science platform. $25,000 launch capital from Chris Mahaffey arrives next week to fund the product-to-market launch.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">80%</span><span class="metric-lbl">R.E.A.L. Holdings</span></div>
+<div class="metric"><span class="metric-val">$25K</span><span class="metric-lbl">Launch Capital (Funded)</span></div>
+<div class="metric"><span class="metric-val">Q3 2026</span><span class="metric-lbl">Go-To-Market</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Ownership</div>
+            <div class="dossier-value">R.E.A.L. Holdings LLC: 80% · iO2 Technologies: 20%</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">Health and wellness drops co-developed with iO2 Technologies leveraging iO2&#x27;s oxygenation and water science platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Launch Capital</div>
+            <div class="dossier-value">$25,000 from Chris Mahaffey (10% minority holder) arriving next week — designated to fund product-to-market launch</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">iO2 Synergy</div>
+            <div class="dossier-value">Developed alongside iO2&#x27;s ultra-oxygenated water platform · shared R&amp;D, formulation, and distribution infrastructure</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Distribution</div>
+            <div class="dossier-value">R.E.A.L. Holdings network + iO2&#x27;s retail pipeline (Target, Walmart, Kroger, Safeway via UNFI/KeHE, Amazon FBA)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Q2–Q3 Milestones</div>
+            <div class="dossier-value">Product formulation complete · Launch capital funded · Go-to-market activation Q3 2026</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+<article class="dossier" id="v-pressure-partners" data-tag="wellness" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-wellness">Wellness / Equipment</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">Pressure Partners</h3>
+          <p class="dossier-tagline">Hyperbaric &amp; wellness equipment partner for R.E.A.L. PT — machines made from Theis Tekton composites.</p>
+        </div>
+        <span class="dossier-status st-partner">STRATEGIC PARTNER</span>
+      </div>
+      <p class="dossier-summary">Exclusive equipment partner for R.E.A.L. PT &amp; Wellness, supplying hyperbaric, hypobaric &amp; wellness chambers plus the industry-leading multi-frequency light bed. Machines are manufactured from Theis Tekton advanced composite materials — vertically integrated from manufacturing through distribution to end-use.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">Theis Tekton</span><span class="metric-lbl">Composite Machines</span></div>
+<div class="metric"><span class="metric-val">Revenue Share</span><span class="metric-lbl">Acquisition Model</span></div>
+<div class="metric"><span class="metric-val">Exclusive</span><span class="metric-lbl">R.E.A.L. PT Partner</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partnership Role</div>
+            <div class="dossier-value">Exclusive equipment partner for R.E.A.L. PT &amp; Wellness — supplies hyperbaric, hypobaric &amp; wellness chambers + multi-frequency light beds</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Manufacturing Synergy</div>
+            <div class="dossier-value">Machines manufactured from Theis Tekton advanced composite materials (Parresia/Theis Tekton) — manufacture → distribute → deploy at R.E.A.L. PT</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Equipment</div>
+            <div class="dossier-value">Hypobaric chambers · Hyperbaric chambers · Wellness chambers · Industry-leading multi-frequency light bed · Full biohacking equipment lines</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Clients</div>
+            <div class="dossier-value">Physician offices · Longevity and wellness clinics · High-end spas · R.E.A.L. PT &amp; Wellness (flagship end-user)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Revenue Model</div>
+            <div class="dossier-value">Revenue-sharing program — &#x27;Save your capital for marketing!&#x27; No large upfront capital required</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://pressurepartnersinc.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-magwater" data-tag="energy" data-new="true">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-energy">Water / CleanTech</span>
+          <span class="new-badge">NEW THIS QUARTER</span>
+          <h3 class="dossier-name">MagWater / Electro-Aeration Inc.</h3>
+          <p class="dossier-tagline">Engineered water infrastructure — 20+ year platform · North Shore Pittsburgh 3rd partner · $1M raise led by JS.</p>
+        </div>
+        <span class="dossier-status st-raising">ACTIVE — $1M Raise</span>
+      </div>
+      <p class="dossier-summary">Talbott Howard&#x27;s MagWater / Electro-Aeration is a 20+ year engineered water infrastructure platform brought into the R.E.A.L.-Theis North Shore Pittsburgh development as a third partner. Jonathan Swistock is personally leading their $1,000,000 raise.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$1M</span><span class="metric-lbl">Raise (JS-led)</span></div>
+<div class="metric"><span class="metric-val">20+ yr</span><span class="metric-lbl">Platform</span></div>
+<div class="metric"><span class="metric-val">North Shore</span><span class="metric-lbl">3rd Partner</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partnership Role</div>
+            <div class="dossier-value">Third partner on R.E.A.L.-Theis North Shore Pittsburgh development · Jonathan Swistock personally leading $1,000,000 raise</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Founder / President</div>
+            <div class="dossier-value">Talbott Howard — President, Co-Inventor &amp; Director · talbott@electroaeration.com · 901-734-3982</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Technology</div>
+            <div class="dossier-value">Nano-bubble production via electrolysis (DC-solar powered) · Hydrogen &amp; Oxygen nano-bubbles · Electro-Aeration catalytic water treatment platform</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Applications</div>
+            <div class="dossier-value">Water treatment · Agriculture · Energy · Environmental remediation · Animal husbandry · Industrial · Fracking/produced water (hundreds of thousands of BBLs/day licensed in TX)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Platform Vision</div>
+            <div class="dossier-value">Scalable engineered-water infrastructure platform — measurable gains in productivity, sustainability, resource efficiency, environmental outcomes over 20+ years</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Strategic Initiatives</div>
+            <div class="dossier-value">Commercial deployment expansion · Strategic capital partnerships · TSX public-market pathway (attorney Paul Crath, Crath Miller &amp; Xistris LLP) · Planet TV Studios 12-part series (in discussion)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Capital Ask</div>
+            <div class="dossier-value">$1,000,000 — Jonathan Swistock leading the raise · North Shore Pittsburgh integration + commercial deployment expansion</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://www.mag-water.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-nedgo" data-tag="media" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-media">AI News / Media</span>
+          
+          <h3 class="dossier-name">Nedgo Media</h3>
+          <p class="dossier-tagline">AI local news — 140 brands · $1.4B annualized target · Pittsburgh · contemplated Pittsburgh Pirates exit.</p>
+        </div>
+        <span class="dossier-status st-raising">ACTIVE — Raising ($970K Needed)</span>
+      </div>
+      <p class="dossier-summary">140 AI-powered local news brands launched in 90 days, targeting an Ogden Newspapers acquisition (140 papers). The Friday Night Lights product streamed 1,242 simultaneous HS games with $7.9M Week 1 revenue. $4.2M total raise — $970K in cash needed now to close.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$4.2M</span><span class="metric-lbl">Raise — $970K Now</span></div>
+<div class="metric"><span class="metric-val">$1.4B</span><span class="metric-lbl">Annualized Target</span></div>
+<div class="metric"><span class="metric-val">143x</span><span class="metric-lbl">Projected Return</span></div>
+<div class="metric"><span class="metric-val">$644M</span><span class="metric-lbl">Yr 3 Exit</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Model</div>
+            <div class="dossier-value">140 AI-powered local news brands in 90 days · Targeting Ogden Newspapers acquisition (140 papers)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Friday Night Lights</div>
+            <div class="dossier-value">1,242 simultaneous HS game streams · Week 1 revenue: $7.9M · Annualized: $1.4B</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Raise Status</div>
+            <div class="dossier-value">$4.2M total raise — NOT YET FUNDED · $970,000 in cash needed NOW to close and fully capitalize the raise</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Financials</div>
+            <div class="dossier-value">Year 1 ARR: $50M · EBITDA: 55% · 143x projected return · $644M Year 3 exit</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Ultimate Goal</div>
+            <div class="dossier-value">Acquire Pittsburgh Pirates ($1.8B offer contemplated)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">HQ</div>
+            <div class="dossier-value">Pittsburgh, PA — division of R.E.A.L. Holdings LLC</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://nedgo-media.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-hana-ranch" data-tag="real-estate" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-real-estate">Real Estate / Agriculture</span>
+          
+          <h3 class="dossier-name">Hana Ranch Hawaii JV</h3>
+          <p class="dossier-tagline">3,006-acre Maui · $39M+ non-dilutive · SBA 7(a) 0% fee window expires Sep 30, 2026.</p>
+        </div>
+        <span class="dossier-status st-deadline">ACTIVE — SBA Deadline Sep 30</span>
+      </div>
+      <p class="dossier-summary">A 3,006-acre Maui property with 2 PUC utilities, re-listed at $35M, held in iO2 Hawaii LLC (iO2 80% / Hana Ranch 20%). $39M+ non-dilutive capital available — the SBA 7(a) 0% fee window expires September 30, 2026 and must be filed now.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">3,006</span><span class="metric-lbl">Acres Maui</span></div>
+<div class="metric"><span class="metric-val">$39M+</span><span class="metric-lbl">Non-Dilutive</span></div>
+<div class="metric"><span class="metric-val">Sep 30</span><span class="metric-lbl">SBA Deadline</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Property</div>
+            <div class="dossier-value">3,006 acres, Maui Hawaii · 2 PUC utilities · Re-listed at $35M</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">JV Structure</div>
+            <div class="dossier-value">iO2 Hawaii LLC: iO2 Technologies 80% / Hana Ranch 20%</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Capital</div>
+            <div class="dossier-value">$39M+ non-dilutive available · Year 3 revenue: $29M–$90M</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Critical Deadline</div>
+            <div class="dossier-value">SBA 7(a) 0% fee window expires September 30, 2026 — must file NOW</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://hana-ranch-partner-portal.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-north-shore" data-tag="real-estate" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-real-estate">Real Estate / Development</span>
+          
+          <h3 class="dossier-name">R.E.A.L.-Theis North Shore Pittsburgh</h3>
+          <p class="dossier-tagline">$740M development · $35M PA state committed · brownfield pilot Q4 2026 · now 3 partners.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — State Funded</span>
+      </div>
+      <p class="dossier-summary">A $740M development with $35M Pennsylvania state funding already committed and a 15-acre brownfield pilot in Q4 2026. Theis Tekton construction delivers 85% cost savings vs conventional; MagWater joins as the third partner for engineered water infrastructure.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$740M</span><span class="metric-lbl">Development</span></div>
+<div class="metric"><span class="metric-val">$35M</span><span class="metric-lbl">PA State Committed</span></div>
+<div class="metric"><span class="metric-val">2,000+</span><span class="metric-lbl">Homes</span></div>
+<div class="metric"><span class="metric-val">Q4 2026</span><span class="metric-lbl">Brownfield Pilot</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Total Development</div>
+            <div class="dossier-value">$740M</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">State Funding</div>
+            <div class="dossier-value">$35M Pennsylvania state funding already committed</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Pilot</div>
+            <div class="dossier-value">15-acre brownfield pilot Q4 2026</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Tech</div>
+            <div class="dossier-value">85% cost savings vs conventional construction · 2,000+ homes</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Carbon Revenue</div>
+            <div class="dossier-value">Verra/Puro.earth carbon credit program — additional revenue layer</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Partners</div>
+            <div class="dossier-value">URA Pittsburgh · 3M · PA DEP · EPA Brownfields</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Third Partner</div>
+            <div class="dossier-value">MagWater / Electro-Aeration Inc. (Talbott Howard) — engineered water infrastructure deployed throughout development</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">MagWater Capital</div>
+            <div class="dossier-value">$1,000,000 raise led by Jonathan Swistock for MagWater&#x27;s North Shore integration and commercial deployment</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://real-theis-northshore.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-roatan" data-tag="international" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-international">Hospitality / Gaming</span>
+          
+          <h3 class="dossier-name">Theis × Roatán Honduras</h3>
+          <p class="dossier-tagline">$500M 7-year vision · only casino parcel per IHT law · adjacent to Ritz-Carlton · $25–50M Phase 1.</p>
+        </div>
+        <span class="dossier-status st-raising">ACTIVE — Raising</span>
+      </div>
+      <p class="dossier-summary">40 acres on the North Shore of Roatán — the only qualifying casino parcel per IHT law, adjacent to the Ritz-Carlton. Eight ventures planned on-site, built with Theis SIP panels for 40–55% cost savings and Category 5 hurricane certification.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$500M</span><span class="metric-lbl">7-Yr Vision</span></div>
+<div class="metric"><span class="metric-val">$25–50M</span><span class="metric-lbl">Phase 1</span></div>
+<div class="metric"><span class="metric-val">40</span><span class="metric-lbl">Acres</span></div>
+<div class="metric"><span class="metric-val">Only</span><span class="metric-lbl">Casino Parcel</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Property</div>
+            <div class="dossier-value">40 acres North Shore, Roatán · Only qualifying casino parcel per IHT law · Adjacent to Ritz-Carlton</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Phase 1 Raise</div>
+            <div class="dossier-value">$25–50M</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">8 Ventures On-Site</div>
+            <div class="dossier-value">Casino (37–183% ROI) · REAL Stem Cell ($14.5K–$18.5K/treatment) · iO2 bottling · Import/export hub · REAL Wellness · REAL Fresh/Canebier restaurant · Theis SIP panel construction</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Construction</div>
+            <div class="dossier-value">Theis SIP panels: 40–55% cost savings · Category 5 hurricane certified</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Vision</div>
+            <div class="dossier-value">$500M 7-year total development</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://roatan-investor-portal.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier featured" id="v-al-tasnim" data-tag="international" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-international">International</span>
+          
+          <h3 class="dossier-name">Theis × Al Tasnim Group (Oman)</h3>
+          <p class="dossier-tagline">$2.4B 20-year JV · 5 business streams · GCC market · Jonathan = partnership lead.</p>
+        </div>
+        <span class="dossier-status st-signed">ACTIVE — SIGNED</span>
+      </div>
+      <p class="dossier-summary">A signed $2.4B, 20-year joint venture with Al Tasnim Group — 40+ years operating with 65% GRC market share in Oman — spanning five business streams across the GCC. Jonathan Swistock is the partnership lead.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$2.4B</span><span class="metric-lbl">20-Yr JV</span></div>
+<div class="metric"><span class="metric-val">5</span><span class="metric-lbl">Business Streams</span></div>
+<div class="metric"><span class="metric-val">65%</span><span class="metric-lbl">Oman GRC Share</span></div>
+<div class="metric"><span class="metric-val">SIGNED</span><span class="metric-lbl">Status</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Partner</div>
+            <div class="dossier-value">Al Tasnim Group — 40+ years operating · 65% GRC market share in Oman</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Value</div>
+            <div class="dossier-value">$2,400,000,000 over 20 years</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">5 Streams</div>
+            <div class="dossier-value">Theis Construction/Tekton materials · Surface coatings tech · Armoris Defense distribution · iO2 GCC distribution · Pure Defense GCC distribution · Engineering services</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">Partnership Lead — jons@drinkio2.com</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://theis-altasnim-portal.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-atom-console" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Gaming / Tech</span>
+          
+          <h3 class="dossier-name">ATOM Console X — Roatán</h3>
+          <p class="dossier-tagline">Gaming + edge computing · $5M raise at $15M pre-money = 25% equity · Próspera ZEDE.</p>
+        </div>
+        <span class="dossier-status st-raising">ACTIVE — Raising</span>
+      </div>
+      <p class="dossier-summary">A gaming and edge-computing console built on AMD Ryzen 7 + RTX 5070 Blackwell + Akamai edge, structured through Próspera ZEDE LLC. $5M raise at $15M pre-money for 25% equity, with exit targets Sony, NVIDIA, and Akamai.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$5M</span><span class="metric-lbl">Raise</span></div>
+<div class="metric"><span class="metric-val">$15M</span><span class="metric-lbl">Pre-Money</span></div>
+<div class="metric"><span class="metric-val">25%</span><span class="metric-lbl">Equity</span></div>
+<div class="metric"><span class="metric-val">$9.93M</span><span class="metric-lbl">Yr 1 Revenue</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Structure</div>
+            <div class="dossier-value">$5M raise at $15M pre-money = 25% equity · Próspera ZEDE LLC</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hardware</div>
+            <div class="dossier-value">AMD Ryzen 7 + RTX 5070 Blackwell + Akamai edge · $799–$1,099 + $9.99–$19.99/mo subscription</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Year 1 Revenue</div>
+            <div class="dossier-value">$9,930,000</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Exit Targets</div>
+            <div class="dossier-value">Sony · NVIDIA · Akamai</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://atom-console-x-roatan.vercel.app" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-ancient-proof" data-tag="flagship" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-flagship">Premium Spirits</span>
+          
+          <h3 class="dossier-name">Ancient Proof Whiskey</h3>
+          <p class="dossier-tagline">World&#x27;s first ginseng-infused Kentucky bourbon · Jonathan is CEO &amp; Co-Founder · 33%+ equity.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Production</span>
+      </div>
+      <p class="dossier-summary">The world&#x27;s first ginseng-infused Kentucky bourbon whiskey — 8 SKUs, premium positioning, and a unique brand category with no direct competitor. Production is active with a future raise planned for scale.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">33%+</span><span class="metric-lbl">JS Equity / CEO</span></div>
+<div class="metric"><span class="metric-val">8</span><span class="metric-lbl">SKUs</span></div>
+<div class="metric"><span class="metric-val">#1</span><span class="metric-lbl">Only Ginseng Bourbon</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">CEO &amp; Co-Founder · 33%+ equity</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">World&#x27;s first ginseng-infused Kentucky bourbon whiskey · 8 SKUs · premium positioning</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Differentiation</div>
+            <div class="dossier-value">Only ginseng-infused Kentucky bourbon in existence — unique IP and brand category</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Q2 Status</div>
+            <div class="dossier-value">Production active · Future raise planned for scale</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://ancientproof.vercel.app/store.html" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-smartscan" data-tag="technology" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-technology">Retail AI</span>
+          
+          <h3 class="dossier-name">R.E.A.L. SmartScan</h3>
+          <p class="dossier-tagline">AI retail analytics · 847+ retailers · 4.9M+ users · 99.2% accuracy · 90% JS.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — Revenue</span>
+      </div>
+      <p class="dossier-summary">An AI retail analytics platform with active revenue across 847+ retailers and 4.9M+ users at 99.2% accuracy. Jonathan owns 90% (may adjust to 30% upon future structuring), with a future institutional raise planned.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">847+</span><span class="metric-lbl">Retailers</span></div>
+<div class="metric"><span class="metric-val">4.9M+</span><span class="metric-lbl">Users</span></div>
+<div class="metric"><span class="metric-val">99.2%</span><span class="metric-lbl">Accuracy</span></div>
+<div class="metric"><span class="metric-val">90%</span><span class="metric-lbl">JS Owner</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Ownership</div>
+            <div class="dossier-value">90% Jonathan Swistock (may adjust to 30% upon future structuring)</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Scale</div>
+            <div class="dossier-value">847+ retailers · 4.9M+ users · 99.2% accuracy</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Q2 Status</div>
+            <div class="dossier-value">Active revenue · Future institutional raise planned</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://www.real-smartscan.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-armoris" data-tag="defense" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-defense">Defense / Armored</span>
+          
+          <h3 class="dossier-name">Armoris Defense / Armored Luxury</h3>
+          <p class="dossier-tagline">Armored vehicles · B4–B7 protection · 5 vehicles in inventory · Jonathan = Director of BD.</p>
+        </div>
+        <span class="dossier-status st-active">ACTIVE — BD Role</span>
+      </div>
+      <p class="dossier-summary">Armored vehicles with B4–B7 protection levels and 5 vehicles currently in inventory ($185K–$850K). Jonathan serves as Director of Business Development, with active BD and sales for government, executive protection, diplomatic, and commercial high-security transport.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">B4–B7</span><span class="metric-lbl">Protection</span></div>
+<div class="metric"><span class="metric-val">5</span><span class="metric-lbl">Vehicles In Inventory</span></div>
+<div class="metric"><span class="metric-val">$185K–$850K</span><span class="metric-lbl">Price Range</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Jonathan&#x27;s Role</div>
+            <div class="dossier-value">Director of Business Development</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Inventory</div>
+            <div class="dossier-value">5 armored vehicles · Protection levels B4–B7 · Price range: $185,000–$850,000</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Market</div>
+            <div class="dossier-value">Government, executive protection, diplomatic, commercial high-security transport</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Q2 Status</div>
+            <div class="dossier-value">Active BD and sales activity</div>
+          </div></div>
+        
+        <a class="dossier-link" href="https://armoredluxury.com" target="_blank" rel="noopener">Visit site / data room ↗</a>
+      </details>
+    </article>
+<article class="dossier" id="v-pure-defense" data-tag="defense" data-new="false">
+      <div class="dossier-head">
+        <div class="dossier-head-left">
+          <span class="dossier-tag tag-defense">Public Safety</span>
+          
+          <h3 class="dossier-name">Pure Defense</h3>
+          <p class="dossier-tagline">FDA-registered first aid &amp; eye wash — acquisition ON HOLD pending verified purchase orders.</p>
+        </div>
+        <span class="dossier-status st-hold">ON HOLD — Due Diligence</span>
+      </div>
+      <p class="dossier-summary">Acquisition is ON HOLD — R.E.A.L. Holdings does not close on representations alone. Willem Kleyne must open the books and provide verified purchase orders (including the Oregon State Police contract) before any funds are released. Capital originally earmarked here has been redirected to Green Drops.</p>
+      <div class="dossier-metrics"><div class="metric"><span class="metric-val">$135K</span><span class="metric-lbl">Asking (On Hold)</span></div>
+<div class="metric"><span class="metric-val">$268.9M</span><span class="metric-lbl">Upside if Cleared</span></div>
+<div class="metric"><span class="metric-val">ON HOLD</span><span class="metric-lbl">Pending Verified POs</span></div></div>
+      <details class="dossier-details">
+        <summary>Full venture detail <span class="chev">▾</span></summary>
+        <div class="dossier-grid"><div class="dossier-row">
+            <div class="dossier-label">Status</div>
+            <div class="dossier-value">ACQUISITION ON HOLD — awaiting Willem Kleyne to open books and provide verified purchase orders before any funds are released</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Product</div>
+            <div class="dossier-value">FDA-registered sterile wound care and eye wash · U.S. Trademark #2711840</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Seller</div>
+            <div class="dossier-value">Willem Kleyne / Bio-Logic Aqua, Grants Pass OR — $135K asking price</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Claimed Revenue</div>
+            <div class="dossier-value">Oregon State Police: 27,700 units × 6 cycles/yr = $2,000,000/yr — UNVERIFIED pending purchase order documentation</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Hold Condition</div>
+            <div class="dossier-value">Willem Kleyne must open books and provide verified purchase orders (incl. Oregon State Police contract) before closing</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Capital Pivot</div>
+            <div class="dossier-value">Capital redirected to Green Drops — faster, cleaner path to revenue with iO2, a partner whose financials are fully known</div>
+          </div>
+<div class="dossier-row">
+            <div class="dossier-label">Upside if Cleared</div>
+            <div class="dossier-value">50-state law enforcement potential: $268,900,000/yr · Exclusive global distribution rights · U.S. Trademark #2711840</div>
+          </div></div>
+        
+        
+      </details>
+    </article>
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO SUMMARY -->
+<section id="summary">
+  <div class="section-inner">
+    <p class="section-label">Quarterly Summary</p>
+    <h2 class="section-title">Portfolio at a <em>Glance</em></h2>
+    <p class="section-desc">All 20 ventures with lead metric and current Q2 status. Click any venture to jump to its full dossier.</p>
+    <div class="table-wrap">
+      <table class="data-table summary-table">
+        <thead><tr><th class="num">#</th><th>Venture</th><th>Sector</th><th>Lead Metric</th><th>Q2 Status</th></tr></thead>
+        <tbody><tr>
+          <td class="num muted">1</td>
+          <td><a href="#v-windward"><strong>Windward Enterprises / NewCo SBA Package</strong></a></td>
+          <td>Logistics / Manufacturing Finance</td>
+          <td class="gold">$73.8M Equipment Collateral</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — Lender Discussions</td>
+        </tr>
+<tr>
+          <td class="num muted">2</td>
+          <td><a href="#v-xtt"><strong>Xtreme Transport Technologies (XTT)</strong></a></td>
+          <td>Hazmat / Battery Safety</td>
+          <td class="gold">$10M Series 1 Raise</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — Series 1 Open</td>
+        </tr>
+<tr>
+          <td class="num muted">3</td>
+          <td><a href="#v-tpp"><strong>Tekton Pole &amp; Pipe (TPP)</strong></a></td>
+          <td>Utility Infrastructure</td>
+          <td class="gold">$25M Raise</td>
+          <td><span class="status-dot st-raising"></span>PRE-REVENUE — Raising</td>
+        </tr>
+<tr>
+          <td class="num muted">4</td>
+          <td><a href="#v-ky-platform"><strong>Kentucky Industrial Platform — Paradise Regional Industrial Park</strong></a></td>
+          <td>CleanTech / Infrastructure</td>
+          <td class="gold">$74M Total Platform</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — Grant Deadlines Jun/Jul</td>
+        </tr>
+<tr>
+          <td class="num muted">5</td>
+          <td><a href="#v-real-pt"><strong>R.E.A.L. PT &amp; Wellness</strong></a></td>
+          <td>Healthcare / HBOT</td>
+          <td class="gold">$7M Raise (15%)</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — UBS Term Sheet</td>
+        </tr>
+<tr>
+          <td class="num muted">6</td>
+          <td><a href="#v-io2"><strong>iO2 Technologies / DrinkiO2</strong></a></td>
+          <td>Functional Beverage</td>
+          <td class="gold">20% JS Equity / CEO</td>
+          <td><span class="status-dot st-active"></span>LAUNCH — Jul 15, 2026</td>
+        </tr>
+<tr>
+          <td class="num muted">7</td>
+          <td><a href="#v-green-drops"><strong>Green Drops</strong></a></td>
+          <td>Health / Wellness</td>
+          <td class="gold">80% R.E.A.L. Holdings</td>
+          <td><span class="status-dot st-active"></span>LAUNCHING — Funded</td>
+        </tr>
+<tr>
+          <td class="num muted">8</td>
+          <td><a href="#v-pressure-partners"><strong>Pressure Partners</strong></a></td>
+          <td>Wellness / Equipment</td>
+          <td class="gold">Theis Tekton Composite Machines</td>
+          <td><span class="status-dot st-partner"></span>STRATEGIC PARTNER</td>
+        </tr>
+<tr>
+          <td class="num muted">9</td>
+          <td><a href="#v-magwater"><strong>MagWater / Electro-Aeration Inc.</strong></a></td>
+          <td>Water / CleanTech</td>
+          <td class="gold">$1M Raise (JS-led)</td>
+          <td><span class="status-dot st-raising"></span>ACTIVE — $1M Raise</td>
+        </tr>
+<tr>
+          <td class="num muted">10</td>
+          <td><a href="#v-nedgo"><strong>Nedgo Media</strong></a></td>
+          <td>AI News / Media</td>
+          <td class="gold">$4.2M Raise — $970K Now</td>
+          <td><span class="status-dot st-raising"></span>ACTIVE — Raising ($970K Needed)</td>
+        </tr>
+<tr>
+          <td class="num muted">11</td>
+          <td><a href="#v-hana-ranch"><strong>Hana Ranch Hawaii JV</strong></a></td>
+          <td>Real Estate / Agriculture</td>
+          <td class="gold">3,006 Acres Maui</td>
+          <td><span class="status-dot st-deadline"></span>ACTIVE — SBA Deadline Sep 30</td>
+        </tr>
+<tr>
+          <td class="num muted">12</td>
+          <td><a href="#v-north-shore"><strong>R.E.A.L.-Theis North Shore Pittsburgh</strong></a></td>
+          <td>Real Estate / Development</td>
+          <td class="gold">$740M Development</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — State Funded</td>
+        </tr>
+<tr>
+          <td class="num muted">13</td>
+          <td><a href="#v-roatan"><strong>Theis × Roatán Honduras</strong></a></td>
+          <td>Hospitality / Gaming</td>
+          <td class="gold">$500M 7-Yr Vision</td>
+          <td><span class="status-dot st-raising"></span>ACTIVE — Raising</td>
+        </tr>
+<tr>
+          <td class="num muted">14</td>
+          <td><a href="#v-al-tasnim"><strong>Theis × Al Tasnim Group (Oman)</strong></a></td>
+          <td>International</td>
+          <td class="gold">$2.4B 20-Yr JV</td>
+          <td><span class="status-dot st-signed"></span>ACTIVE — SIGNED</td>
+        </tr>
+<tr>
+          <td class="num muted">15</td>
+          <td><a href="#v-atom-console"><strong>ATOM Console X — Roatán</strong></a></td>
+          <td>Gaming / Tech</td>
+          <td class="gold">$5M Raise</td>
+          <td><span class="status-dot st-raising"></span>ACTIVE — Raising</td>
+        </tr>
+<tr>
+          <td class="num muted">16</td>
+          <td><a href="#v-ancient-proof"><strong>Ancient Proof Whiskey</strong></a></td>
+          <td>Premium Spirits</td>
+          <td class="gold">33%+ JS Equity / CEO</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — Production</td>
+        </tr>
+<tr>
+          <td class="num muted">17</td>
+          <td><a href="#v-smartscan"><strong>R.E.A.L. SmartScan</strong></a></td>
+          <td>Retail AI</td>
+          <td class="gold">847+ Retailers</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — Revenue</td>
+        </tr>
+<tr>
+          <td class="num muted">18</td>
+          <td><a href="#v-armoris"><strong>Armoris Defense / Armored Luxury</strong></a></td>
+          <td>Defense / Armored</td>
+          <td class="gold">B4–B7 Protection</td>
+          <td><span class="status-dot st-active"></span>ACTIVE — BD Role</td>
+        </tr>
+<tr>
+          <td class="num muted">19</td>
+          <td><a href="#v-pure-defense"><strong>Pure Defense</strong></a></td>
+          <td>Public Safety</td>
+          <td class="gold">$135K Asking (On Hold)</td>
+          <td><span class="status-dot st-hold"></span>ON HOLD — Due Diligence</td>
+        </tr>
+</tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="alt-bg">
+  <div class="section-inner">
+    <p class="section-label">Time-Sensitive</p>
+    <h2 class="section-title">Critical Deadlines &amp; <em>Pending Actions</em></h2>
+    <p class="section-desc">Q2–Q3 2026 time-sensitive items across the portfolio — grant windows, production launches, and capital triggers.</p>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-date">Jun 30</span><div><div class="tl-action">USDA RBDG / REDLG grant submission</div><div class="tl-venture">KY Industrial Platform</div></div><span class="tl-pri pri-urgent">Urgent</span></div>
+      <div class="tl-item"><span class="tl-date">Jun 30</span><div><div class="tl-action">Keyhorse Capital Q2 close window</div><div class="tl-venture">KY Industrial Platform</div></div><span class="tl-pri pri-urgent">Urgent</span></div>
+      <div class="tl-item"><span class="tl-date">Jul 8</span><div><div class="tl-action">ARC POWER Grant submission</div><div class="tl-venture">KY LFG Data Center</div></div><span class="tl-pri pri-urgent">Urgent</span></div>
+      <div class="tl-item"><span class="tl-date">Jul 15</span><div><div class="tl-action">iO2 Technologies first production run</div><div class="tl-venture">iO2 / DrinkiO2</div></div><span class="tl-pri pri-key">Key Milestone</span></div>
+      <div class="tl-item"><span class="tl-date">Sep 30</span><div><div class="tl-action">SBA 7(a) 0% fee window — file now</div><div class="tl-venture">Hana Ranch Hawaii JV</div></div><span class="tl-pri pri-high">High</span></div>
+      <div class="tl-item"><span class="tl-date">Q3 2026</span><div><div class="tl-action">Green Drops product-to-market launch</div><div class="tl-venture">Green Drops (R.E.A.L./iO2) — $25K CM funded</div></div><span class="tl-pri pri-key">Funded</span></div>
+      <div class="tl-item"><span class="tl-date">Q4 2026</span><div><div class="tl-action">North Shore brownfield pilot</div><div class="tl-venture">R.E.A.L.-Theis North Shore Pittsburgh</div></div><span class="tl-pri pri-track">Tracking</span></div>
+      <div class="tl-item"><span class="tl-date">ASAP</span><div><div class="tl-action">Jody call — Windward/NewCo SBA + KY lender</div><div class="tl-venture">Windward / XTT / TPP NewCo — $1M fee trigger</div></div><span class="tl-pri pri-high">Fee Trigger</span></div>
+      <div class="tl-item"><span class="tl-date">ASAP</span><div><div class="tl-action">Nedgo Media $970K final close</div><div class="tl-venture">Nedgo Media Pittsburgh — cash needed now</div></div><span class="tl-pri pri-urgent">Urgent</span></div>
+      <div class="tl-item"><span class="tl-date">ASAP</span><div><div class="tl-action">Close $1M MagWater raise — North Shore integration</div><div class="tl-venture">MagWater / Electro-Aeration</div></div><span class="tl-pri pri-high">Active</span></div>
+      <div class="tl-item"><span class="tl-date">ASAP</span><div><div class="tl-action">Third-party certified appraisal — $73.8M equipment</div><div class="tl-venture">Windward / NewCo SBA</div></div><span class="tl-pri pri-high">SBA Required</span></div>
+      <div class="tl-item"><span class="tl-date">ASAP</span><div><div class="tl-action">Open R.E.A.L. PT LA location — lease / site selection</div><div class="tl-venture">R.E.A.L. PT &amp; Wellness — LA expansion</div></div><span class="tl-pri pri-track">LA Expansion</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="cta-block">
+      <h2>Capital Access — AAJ Capital × Cap Sherpa</h2>
+      <p>Mutual NDA executed March 17, 2026. An ongoing, long-term capital access partnership — Jonathan Swistock continuously brings new deals to Cap Sherpa across a $500K–$20M range. Active engagements: R.E.A.L. PT (VC), KY Industrial (grants), Windward/NewCo SBA, Nedgo Media ($970K close), Hana Ranch SBA 7(a), MagWater $1M raise.</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a href="mailto:jswistock@gmail.com" class="btn-primary">jswistock@gmail.com</a>
+        <a href="mailto:team@capsherpa.com" class="btn-outline">team@capsherpa.com</a>
+        <a href="https://calendly.com/aldi-agaj/30min" target="_blank" rel="noopener" class="btn-outline">Book 30 min ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="confidential-badge">● Confidential</span>
+        <p>R.E.A.L. Holdings LLC — Q2 2026 Quarterly Investor Portal. Prepared by Jonathan Swistock, CEO (90%), and issued to Chris Mahaffey (10% passive minority holder) and accredited investors including AAJ Capital × Cap Sherpa.</p>
+      </div>
+      <div class="footer-brand">
+        <p><strong style="color:var(--text)">Jonathan Swistock, CEO</strong><br>jswistock@gmail.com<br>212 N 2nd St, Suite 100, Richmond, KY 40475<br>Data room: jswistock19@gmail.com Google Drive</p>
+      </div>
+    </div>
+    <div class="footer-disclaimer">
+      OFFICIAL Q2 2026 QUARTERLY REPORT — R.E.A.L. Holdings LLC. Chris Mahaffey is a passive minority holder with no operational role. Green Drops: $25,000 investment from Chris Mahaffey designated for product-to-market launch (arriving next week). All projections are forward-looking and subject to material risks. Lendable values at 80% advance rate are estimates pending third-party certified appraisal — not a lending commitment. This document also serves as an investor package for accredited investors under Rule 501 of Regulation D. Not an offer to sell or solicitation to purchase securities. Sources: Windward Capital-DD package; XTT-Assets.xlsx; KY Landfill Methane Blueprint; Muhlenberg Economic Growth Alliance; pressurepartnersinc.com; mag-water.com; electroaeration.com; Walmart Project Gigaton (corporate.walmart.com); R.E.A.L. Holdings Google Drive; Theis Industries internal documents.
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const bar=document.getElementById('filterBar');
+  const list=document.getElementById('ventureList');
+  if(bar&&list){
+    bar.addEventListener('click',function(e){
+      const btn=e.target.closest('.filter-btn');if(!btn)return;
+      bar.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f=btn.dataset.filter;
+      list.querySelectorAll('.dossier').forEach(card=>{
+        let show=false;
+        if(f==='all')show=true;
+        else if(f==='new')show=card.dataset.new==='true';
+        else show=card.dataset.tag===f;
+        card.style.display=show?'':'none';
+      });
+    });
+  }
+})();
+</script>
+</body>
+</html>
